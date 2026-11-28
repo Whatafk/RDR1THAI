@@ -1,10 +1,17 @@
 {
-  "versionCode": 29,
-  "versionName": "4.0",
+  "versionCode": 30,
+  "versionName": "4.1",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19400072,
-  "changelog": "• เพิ่มปุ่ม '⏪ เลือก / ย้อนเวอร์ชันแพตช์ไทย (ทุกเวอร์ชัน)' ในแท็บ ม็อด/แพทช์ (สลับได้ตั้งแต่ v1.8 – v2.1.1 พร้อมล้างไฟล์ส่วนเกินให้อัตโนมัติ)\n• เพิ่มปุ่ม '⏪ เลือก / ย้อนเวอร์ชัน Save Manager (v3.0–v4.0)' ในแท็บ ตัวเกม ให้ดาวน์โหลดตัวจัดการย้อนหลังได้ทุกเวอร์ชัน",
+  "sizeBytes": 19404168,
+  "changelog": "• แก้ภาพในน้ำ/ฟองคลื่นแตกเป็นพิกเซลในโหมด 60 FPS Boost และ Lite (เปิด Improved Water + SGSR1 และปิด MipDropCount)\n• เพิ่มแฟล็ก DiscardZPrepass คู่กับ UseDepthCopy ในโปรไฟล์ Mali-G57 / Unknown Mali และหน้าปรับกราฟิกเอง\n• อัปเกรดปุ่มส่ง Log แจ้งปัญหา: ให้เลือก/พิมพ์ระบุอาการที่พบ + แนบรายละเอียดการปรับกราฟิกทุกช่อง + ผลตรวจวินิจฉัยอัตโนมัติ",
   "versions": [
+    {
+      "versionCode": 30,
+      "versionName": "4.1",
+      "label": "v4.1 (ล่าสุด — แก้น้ำแตกเป็นพิกเซล + DiscardZPrepass Mali + ส่ง Log ละเอียด)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.1.apk",
+      "sizeBytes": 19404168
+    },
     {
       "versionCode": 29,
       "versionName": "4.0",
