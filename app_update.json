@@ -1,7 +1,86 @@
 {
-  "versionCode": 28,
-  "versionName": "3.9",
+  "versionCode": 29,
+  "versionName": "4.0",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19395976,
-  "changelog": "• แก้อาการกระตุก/เฟรมร่วงใน v3.5–v3.8: คืนค่า Android_PerfMode เต็มรูปแบบ (ContentScaleFactor, เงา, น้ำ, การสะท้อน, DRS, AF, LockHD) ให้โหมด 60 FPS Boost / Lite / Ultra-Lite / ปรับเอง ลื่นเต็มสเปกเหมือนเดิมทุกประการ\n• อัปเดต tune_android.rpf อัตโนมัติเมื่อเปิดแอป (คงโหมด Original ไว้ตามเดิม)"
+  "sizeBytes": 19400072,
+  "changelog": "• เพิ่มปุ่ม '⏪ เลือก / ย้อนเวอร์ชันแพตช์ไทย (ทุกเวอร์ชัน)' ในแท็บ ม็อด/แพทช์ (สลับได้ตั้งแต่ v1.8 – v2.1.1 พร้อมล้างไฟล์ส่วนเกินให้อัตโนมัติ)\n• เพิ่มปุ่ม '⏪ เลือก / ย้อนเวอร์ชัน Save Manager (v3.0–v4.0)' ในแท็บ ตัวเกม ให้ดาวน์โหลดตัวจัดการย้อนหลังได้ทุกเวอร์ชัน",
+  "versions": [
+    {
+      "versionCode": 29,
+      "versionName": "4.0",
+      "label": "v4.0 (ล่าสุด — รองรับย้อนเวอร์ชันแพตช์ไทย & ตัวจัดการทุกเวอร์ชัน)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.0.apk",
+      "sizeBytes": 19400072
+    },
+    {
+      "versionCode": 28,
+      "versionName": "3.9",
+      "label": "v3.9 (แก้เฟรมร่วงโหมดกราฟิก + รองรับป้ายเมือง Armadillo)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.9.apk",
+      "sizeBytes": 19395976
+    },
+    {
+      "versionCode": 27,
+      "versionName": "3.8",
+      "label": "v3.8 (ลบเซฟปัจจุบัน + Auto-Backup + 5 โปรไฟล์ชิป)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.8.apk",
+      "sizeBytes": 19395976
+    },
+    {
+      "versionCode": 26,
+      "versionName": "3.7",
+      "label": "v3.7 (แก้ 20 FPS โหมด Original)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.7.apk",
+      "sizeBytes": 19387784
+    },
+    {
+      "versionCode": 25,
+      "versionName": "3.6",
+      "label": "v3.6 (แก้เด้งสลับโหมดกราฟิกกลางเกม)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.6.apk",
+      "sizeBytes": 19387784
+    },
+    {
+      "versionCode": 24,
+      "versionName": "3.5",
+      "label": "v3.5 (ทดลองแยก PerfMode)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.5.apk",
+      "sizeBytes": 19383688
+    },
+    {
+      "versionCode": 23,
+      "versionName": "3.4",
+      "label": "v3.4 (ล็อกภาพ HD + ล้างแพตช์เก่า)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.4.apk",
+      "sizeBytes": 19383688
+    },
+    {
+      "versionCode": 22,
+      "versionName": "3.3",
+      "label": "v3.3 (หน้าต่างอัปเดต Log + จัดการดาวน์โหลด)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.3.apk",
+      "sizeBytes": 19383688
+    },
+    {
+      "versionCode": 21,
+      "versionName": "3.2",
+      "label": "v3.2 (ปรับปรุงตัวติดตั้งเกม)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.2.apk",
+      "sizeBytes": 19383688
+    },
+    {
+      "versionCode": 20,
+      "versionName": "3.1",
+      "label": "v3.1 (ปรับปรุงระบบกราฟิก Lite)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.1.apk",
+      "sizeBytes": 19383688
+    },
+    {
+      "versionCode": 19,
+      "versionName": "3.0",
+      "label": "v3.0 (หน้าปรับแต่งกราฟิก 2x2)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.0.apk",
+      "sizeBytes": 19375496
+    }
+  ]
 }
