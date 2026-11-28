@@ -14,5 +14,82 @@
       "name": "armadillo_android.rpf",
       "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf"
     }
+  ],
+  "versions": [
+    {
+      "version": "2.1.1",
+      "label": "v2.1.1 (ล่าสุด — ป้ายเมือง Armadillo อ่านชัด High-Contrast)",
+      "notes": "แปลป้ายเมือง Armadillo 13 จุด (สถานีรถไฟ, ซาลูน, ร้านปืน, ร้านของชำ, คลินิก, ร้านตีเหล็ก, หมอฟัน, ธนาคาร, ขนส่ง, ร้านทำศพ, นายอำเภอ) แบบตัวหนาขอบดำอ่านชัดทุกโหมดกราฟิก",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/flash_android.rpf"
+        },
+        {
+          "name": "armadillo_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf"
+        }
+      ]
+    },
+    {
+      "version": "2.0",
+      "label": "v2.0 (โลโก้ Undead Nightmare + แดนคนบาป, ไม่มีป้ายร้านไทย)",
+      "notes": "เวอร์ชันก่อนเพิ่มป้ายร้านเมือง Armadillo (เหมาะสำหรับผู้เล่นที่ต้องการป้ายร้านเดิมภาษาอังกฤษ)",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v2.0/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v2.0/flash_android.rpf"
+        }
+      ]
+    },
+    {
+      "version": "1.9.2",
+      "label": "v1.9.2 (โลโก้ 'แดนคนบาป วิถีคนเถื่อน' สีขาว+แดง)",
+      "notes": "โลโก้หน้าหลักสีขาว+ดวงอาทิตย์แดงและขอบหน้าหยุดเกม ก่อนอัปเดตโลโก้ Undead Nightmare",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v1.9.2/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v1.9.2/flash_android.rpf"
+        }
+      ]
+    },
+    {
+      "version": "1.9",
+      "label": "v1.9 (โลโก้ไทยหน้าหลักชุดแรก + หน้าบันทึก)",
+      "notes": "เพิ่มโลโก้ไทย 'แดนคนบาป วิถีคนเถื่อน' ชุดแรกและข้อความหน้าบันทึก",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v1.9/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v1.9/flash_android.rpf"
+        }
+      ]
+    },
+    {
+      "version": "1.8",
+      "label": "v1.8 (แพตช์ข้อความภาษาไทยล้วน)",
+      "notes": "แพตช์ข้อความภาษาไทยล้วน (strings_android.rpf) ใช้โลโก้เกมต้นฉบับ",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v1.8/strings_android.rpf"
+        }
+      ]
+    }
   ]
 }
