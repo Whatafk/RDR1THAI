@@ -1,7 +1,7 @@
 {
-  "id": "v40_rollback_launch",
+  "id": "v41_water_mali_log",
   "enabled": true,
   "type": "info",
-  "title": "⏪ Save Manager v4.0: ย้อนเวอร์ชันแพตช์ไทย & ตัวจัดการได้ทุกเวอร์ชัน!",
-  "message": "• เพิ่มปุ่ม '⏪ เลือก / ย้อนเวอร์ชันแพตช์ไทย' ในหน้า ม็อด/แพทช์ — สลับไปใช้ v2.1.1 / v2.0 / v1.9.2 / v1.9 / v1.8 ได้ในคลิกเดียว!\n• เพิ่มปุ่มโหลด Save Manager เวอร์ชันเก่า (v3.0–v4.0) ในหน้า ตัวเกม!"
+  "title": "🌊 Save Manager v4.1: แก้น้ำแตกเป็นพิกเซล + DiscardZPrepass Mali + ส่ง Log ละเอียด",
+  "message": "• แก้ภาพน้ำ/ฟองคลื่นเป็นพิกเซลในโหมด Boost และ Lite (เปิด Improved Water + SGSR1 อัตโนมัติ)\n• เพิ่ม DiscardZPrepass คู่กับ UseDepthCopy สำหรับ Mali-G57\n• ส่ง Log แจ้งปัญหาใหม่: ระบุอาการที่เจอ + แนบค่ากราฟิกครบทุกช่อง + วินิจฉัยอัตโนมัติ!"
 }
