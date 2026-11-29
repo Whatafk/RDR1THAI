@@ -1,14 +1,21 @@
 {
-  "versionCode": 31,
-  "versionName": "4.2",
+  "versionCode": 32,
+  "versionName": "4.3",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19404168,
-  "changelog": "• แก้บัคใบไม้ต้นไม้เป็นสีขาว/สีท้องฟ้าในโหมดกราฟิก (ถอด DiscardZPrepass อัตโนมัติออกจากโปรไฟล์ Mali)\n• ยังคงเก็บ UseDepthCopy แก้บัคตัวละครแตก + ตัวแก้พิกเซลน้ำไว้ครบถ้วน\n• คงตัวเลือก DiscardZPrepass แบบกดเปิดเองในหน้าปรับกราฟิกขั้นสูง (ระบุคำเตือนชัดเจน)",
+  "sizeBytes": 19408264,
+  "changelog": "• เพิ่มปุ่ม '🔍 ตรวจหา & ล้างเซฟซ่อน' สแกนเซฟค้างทุกจุดในเครื่อง (/RDR1/save/, /RDR/ เก่า, Android/data และข้อมูลภายในตัวเกมผ่าน SAF โดยไม่ต้องรูท)\n• แก้ปัญหาลบเซฟแล้วเซฟเก่ายังเด้งกลับมาจากการย้ายไฟล์โฟลเดอร์เก่าและข้อมูลในตัวเกม\n• คงตัวแก้ใบไม้สีขาวบน Mali + น้ำแตกเป็นพิกเซลจาก v4.2 ครบถ้วน",
   "versions": [
+    {
+      "versionCode": 32,
+      "versionName": "4.3",
+      "label": "v4.3 (ล่าสุด — ตัวตรวจหา & ล้างเซฟซ่อนแก้เซฟเด้งกลับมา)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.3.apk",
+      "sizeBytes": 19408264
+    },
     {
       "versionCode": 31,
       "versionName": "4.2",
-      "label": "v4.2 (ล่าสุด — แก้บัคใบไม้ต้นไม้สีขาวบน Mali)",
+      "label": "v4.2 (แก้บัคใบไม้ต้นไม้สีขาวบน Mali)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.2.apk",
       "sizeBytes": 19404168
     },
