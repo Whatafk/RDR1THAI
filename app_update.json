@@ -1,14 +1,21 @@
 {
-  "versionCode": 30,
-  "versionName": "4.1",
+  "versionCode": 31,
+  "versionName": "4.2",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19404168,
-  "changelog": "• แก้ภาพในน้ำ/ฟองคลื่นแตกเป็นพิกเซลในโหมด 60 FPS Boost และ Lite (เปิด Improved Water + SGSR1 และปิด MipDropCount)\n• เพิ่มแฟล็ก DiscardZPrepass คู่กับ UseDepthCopy ในโปรไฟล์ Mali-G57 / Unknown Mali และหน้าปรับกราฟิกเอง\n• อัปเกรดปุ่มส่ง Log แจ้งปัญหา: ให้เลือก/พิมพ์ระบุอาการที่พบ + แนบรายละเอียดการปรับกราฟิกทุกช่อง + ผลตรวจวินิจฉัยอัตโนมัติ",
+  "changelog": "• แก้บัคใบไม้ต้นไม้เป็นสีขาว/สีท้องฟ้าในโหมดกราฟิก (ถอด DiscardZPrepass อัตโนมัติออกจากโปรไฟล์ Mali)\n• ยังคงเก็บ UseDepthCopy แก้บัคตัวละครแตก + ตัวแก้พิกเซลน้ำไว้ครบถ้วน\n• คงตัวเลือก DiscardZPrepass แบบกดเปิดเองในหน้าปรับกราฟิกขั้นสูง (ระบุคำเตือนชัดเจน)",
   "versions": [
+    {
+      "versionCode": 31,
+      "versionName": "4.2",
+      "label": "v4.2 (ล่าสุด — แก้บัคใบไม้ต้นไม้สีขาวบน Mali)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.2.apk",
+      "sizeBytes": 19404168
+    },
     {
       "versionCode": 30,
       "versionName": "4.1",
-      "label": "v4.1 (ล่าสุด — แก้น้ำแตกเป็นพิกเซล + DiscardZPrepass Mali + ส่ง Log ละเอียด)",
+      "label": "v4.1 (แก้น้ำแตกเป็นพิกเซล + DiscardZPrepass Mali + ส่ง Log ละเอียด)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.1.apk",
       "sizeBytes": 19404168
     },
