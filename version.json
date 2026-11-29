@@ -1,6 +1,6 @@
 {
-  "version": "2.2",
-  "notes": "v2.2: ปรับปรุงป้ายเมือง Armadillo ใหม่ทั้งหมดด้วยฟอนต์วินเทจสไตล์ RDR2 (Chonburi / Pattaya / Kanit) แบบ 4x Supersampling: ตัวอักษรใหญ่หนา อ่านชัด ไม่ตกบรรทัด ป้ายหมอ 'แพทย์' โค้งรับกรอบสีเขียวทองสวยงาม!",
+  "version": "2.3",
+  "notes": "v2.3: แก้หนังสือพิมพ์ Blackwater Ledger ล้นคอลัมน์ + ขยายตัวอักษรให้อ่านง่ายขึ้น + แปลโฆษณาวินเทจทั้ง 46 ภาพ + ซิงก์ฟอนต์มินิเกม/โป๊กเกอร์ครบ 25 ไฟล์ + ขัดเกลาบทสนทนาคาวบอยให้ดิบสมจริงขึ้นอีก 926 จุด (ยังคงป้ายเมือง Armadillo v2.2 ครบ)",
   "files": [
     {
       "name": "strings_android.rpf",
@@ -17,9 +17,9 @@
   ],
   "versions": [
     {
-      "version": "2.2",
-      "label": "v2.2 (ล่าสุด — ป้ายเมือง Armadillo ฟอนต์วินเทจสไตล์ RDR2)",
-      "notes": "ป้ายเมืองต้นเกม Armadillo 13 จุดดีไซน์ใหม่ด้วยฟอนต์วินเทจ 4x Supersampling (ป้ายหมอ 'แพทย์' โค้งรับกรอบ, ร้านค้าทั่วไป, สถานีรถไฟ, ซาลูน, สำนักงานนายอำเภอ ฯลฯ) คมชัด ไม่ตกบรรทัด",
+      "version": "2.3",
+      "label": "v2.3 (ล่าสุด — แก้หนังสือพิมพ์ล้น + แปลโฆษณา 46 ภาพ + เกลาบทดิบสมจริง)",
+      "notes": "แก้หนังสือพิมพ์ Blackwater Ledger ไม่ให้ล้นคอลัมน์, ขยายฟอนต์อ่านสบายตา, แปลโฆษณาและหัวข่าวอังกฤษ 46 ภาพเป็นไทยวินเทจ 1911, ซิงก์ฟอนต์มินิเกม/โป๊กเกอร์ครบทุกไฟล์, ขัดเกลาบทสนทนาคาวบอยให้ดิบถึงอารมณ์ + ป้ายเมือง Armadillo",
       "files": [
         {
           "name": "strings_android.rpf",
@@ -32,6 +32,25 @@
         {
           "name": "armadillo_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf"
+        }
+      ]
+    },
+    {
+      "version": "2.2",
+      "label": "v2.2 (ป้ายเมือง Armadillo ฟอนต์วินเทจสไตล์ RDR2)",
+      "notes": "ป้ายเมืองต้นเกม Armadillo 13 จุดดีไซน์ใหม่ด้วยฟอนต์วินเทจ 4x Supersampling (ป้ายหมอ 'แพทย์' โค้งรับกรอบ, ร้านค้าทั่วไป, สถานีรถไฟ, ซาลูน, สำนักงานนายอำเภอ ฯลฯ) คมชัด ไม่ตกบรรทัด",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v2.2/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v2.2/flash_android.rpf"
+        },
+        {
+          "name": "armadillo_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/patch/v2.2/armadillo_android.rpf"
         }
       ]
     },
