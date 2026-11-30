@@ -1,14 +1,28 @@
 {
-  "versionCode": 33,
-  "versionName": "4.3",
+  "versionCode": 35,
+  "versionName": "4.5",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19412360,
-  "changelog": "• เพิ่มปุ่ม '🔍 ตรวจหา & ล้างเซฟซ่อน' สแกนเซฟค้างทุกจุดในเครื่อง (/RDR1/save/, /RDR/ เก่า, Android/data และข้อมูลภายในตัวเกมผ่าน SAF โดยไม่ต้องรูท)\n• แก้ปัญหาลบเซฟแล้วเซฟเก่ายังเด้งกลับมาจากการย้ายไฟล์โฟลเดอร์เก่าและข้อมูลในตัวเกม\n• แก้แอปแสดงเลขเวอร์ชันเป็น v4.3 อัตโนมัติ (แก้บัคแสดงเป็น v4.1) + คงตัวแก้ใบไม้สีขาว Mali จาก v4.2",
+  "changelog": "• แก้ปัญหาล็อค 30 FPS บนชิป MediaTek / ARM Mali (เช่น Mali-G615, G610, G720, G57) แม้ตั้ง TargetFPS=60\n• ปิด useSwappy อัตโนมัติใน tune_android.rpf พร้อมอัปเดตไฟล์กราฟิกเก่าให้อัตโนมัติเมื่อเปิดแอป\n• คงฟีเจอร์ทั้งหมดจาก v4.4 (90/120/144 FPS, ล้างเซฟซ่อน, แก้ใบไม้ขาว Mali)",
   "versions": [
+    {
+      "versionCode": 35,
+      "versionName": "4.5",
+      "label": "v4.5 (ล่าสุด — แก้ล็อค 30 FPS บน MediaTek / ARM Mali)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.5.apk",
+      "sizeBytes": 19412360
+    },
+    {
+      "versionCode": 34,
+      "versionName": "4.4",
+      "label": "v4.4 (ล่าสุด — รองรับ 90/120/144 FPS + ตัวเกมปลดล็อกเฟรมเรต)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.4.apk",
+      "sizeBytes": 19412360
+    },
     {
       "versionCode": 33,
       "versionName": "4.3",
-      "label": "v4.3 (ล่าสุด — ตัวตรวจหา & ล้างเซฟซ่อนแก้เซฟเด้งกลับมา)",
+      "label": "v4.3 (ตัวตรวจหา & ล้างเซฟซ่อนแก้เซฟเด้งกลับมา)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.3.apk",
       "sizeBytes": 19412360
     },
