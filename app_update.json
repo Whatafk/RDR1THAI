@@ -1,14 +1,21 @@
 {
-  "versionCode": 36,
-  "versionName": "4.6",
+  "versionCode": 37,
+  "versionName": "4.7",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19412360,
-  "changelog": "• แก้ปัญหาจอดำ / ค้างหน้าเข้าเกม / เด้งหลุดบนมือถือชิป MediaTek & ARM Mali บน Android 16 (คืนค่า useSwappy ให้ครบทุกโปรไฟล์)\n• รองรับตัวเกม v3.1 ที่ปลดล็อค 60 FPS แท้ครบทุก CPU/GPU (รวมถึง Mali/MediaTek) และแก้บั๊กต่อจอยแล้วแผนที่หาย\n• ผู้เล่นเดิมอัปเดต Save Manager เป็น v4.6 แล้วเปิดแอป 1 ครั้ง ระบบจะรีบิลด์ tune_android.rpf ให้อัตโนมัติ",
+  "changelog": "• เพิ่มระบบตรวจจับบิลด์ตัวเกม RDR1 อัตโนมัติ (แยก ThaiClean v3.1 / v4 / v3 / v2 / Original) แสดงในหน้าแท็บ 'ตัวเกม', หน้า 'ตั้งค่า' และแนบในรายงาน Log\n• แนะนำอัปเดตเป็น ThaiClean v3.1 อัตโนมัติในหน้าวิเคราะห์ Log หากตรวจพบตัวเกม v3 หรือ v2 รุ่นเก่า\n• คงการแก้ไขทั้งหมดของ v4.6 (useSwappy บน ARM Mali/MediaTek Android 16 + รองรับ 60/90/120/144 FPS)",
   "versions": [
+    {
+      "versionCode": 37,
+      "versionName": "4.7",
+      "label": "v4.7 (ล่าสุด — ตรวจจับบิลด์ตัวเกม v3.1/v4/v3/v2 + แนบใน Log)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.7.apk",
+      "sizeBytes": 19412360
+    },
     {
       "versionCode": 36,
       "versionName": "4.6",
-      "label": "v4.6 (ล่าสุด — แก้จอดำ/ค้าง Mali Android 16 + รองรับ v3.1 60 FPS ทุกรุ่น)",
+      "label": "v4.6 (แก้จอดำ/ค้าง Mali Android 16 + รองรับ v3.1 60 FPS ทุกรุ่น)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.6.apk",
       "sizeBytes": 19412360
     },
