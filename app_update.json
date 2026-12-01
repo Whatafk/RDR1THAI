@@ -1,10 +1,17 @@
 {
-  "versionCode": 35,
-  "versionName": "4.5",
+  "versionCode": 36,
+  "versionName": "4.6",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19412360,
-  "changelog": "• แก้ปัญหาล็อค 30 FPS บนชิป MediaTek / ARM Mali (เช่น Mali-G615, G610, G720, G57) แม้ตั้ง TargetFPS=60\n• ปิด useSwappy อัตโนมัติใน tune_android.rpf พร้อมอัปเดตไฟล์กราฟิกเก่าให้อัตโนมัติเมื่อเปิดแอป\n• คงฟีเจอร์ทั้งหมดจาก v4.4 (90/120/144 FPS, ล้างเซฟซ่อน, แก้ใบไม้ขาว Mali)",
+  "changelog": "• แก้ปัญหาจอดำ / ค้างหน้าเข้าเกม / เด้งหลุดบนมือถือชิป MediaTek & ARM Mali บน Android 16 (คืนค่า useSwappy ให้ครบทุกโปรไฟล์)\n• รองรับตัวเกม v3.1 ที่ปลดล็อค 60 FPS แท้ครบทุก CPU/GPU (รวมถึง Mali/MediaTek) และแก้บั๊กต่อจอยแล้วแผนที่หาย\n• ผู้เล่นเดิมอัปเดต Save Manager เป็น v4.6 แล้วเปิดแอป 1 ครั้ง ระบบจะรีบิลด์ tune_android.rpf ให้อัตโนมัติ",
   "versions": [
+    {
+      "versionCode": 36,
+      "versionName": "4.6",
+      "label": "v4.6 (ล่าสุด — แก้จอดำ/ค้าง Mali Android 16 + รองรับ v3.1 60 FPS ทุกรุ่น)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.6.apk",
+      "sizeBytes": 19412360
+    },
     {
       "versionCode": 35,
       "versionName": "4.5",
