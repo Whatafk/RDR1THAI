@@ -1,7 +1,7 @@
 {
-  "id": "v45_mali_30fps_fix",
+  "id": "v46_v31_mali_fix_controller_radar",
   "enabled": true,
   "type": "info",
-  "title": "⚡ Save Manager v4.5 + แก้ล็อค 30 FPS บน MediaTek / Mali แล้ว!",
-  "message": "• Save Manager v4.5: แก้บั๊กล็อค 30 FPS บนเครื่องชิป MediaTek Dimensity / ARM Mali (เช่น Mali-G615, G610, G720, G57) โดยตัด useSwappy อัตโนมัติ\n• ผู้เล่นเดิมไม่ต้องโหลดตัวเกมใหม่! แค่กดอัปเดต Save Manager เป็น v4.5 แล้วเปิดแอป 1 ครั้ง ไฟล์กราฟิกจะอัปเดตให้อัตโนมัติ\n• ตัวเกม v3 (ThaiClean-v3) บนเซิร์ฟเวอร์อัปเดตปลดล็อคให้ตั้งแต่ต้นแล้วเช่นกัน"
+  "title": "⚡ อัปเดต Save Manager v4.6 + ตัวเกม v3.1 (แก้จอดำ Mali + 60 FPS ทุกรุ่น + แก้ต่อจอยแผนที่หาย)",
+  "message": "• Save Manager v4.6: แก้ปัญหาจอดำ/ค้างหน้าเข้าเกมบนชิป MediaTek / ARM Mali (Android 16) โดยอัปเดตไฟล์กราฟิกให้อัตโนมัติทันทีที่เปิดแอป\n• ตัวเกม v3.1 (ThaiClean v3.1): ปลดล็อค 60 FPS แท้ครบทุก CPU/GPU (Snapdragon, MediaTek/Mali, Exynos, PowerVR) + แก้บั๊กต่อจอยแล้วแผนที่ย่อหาย\n• แนะนำ: ผู้เล่นที่ใช้จอยหรือชิป MediaTek/Mali ให้อัปเดตทั้ง Save Manager v4.6 และโหลดตัวเกม v3.1 ทับได้เลย (เซฟไม่หาย)"
 }
