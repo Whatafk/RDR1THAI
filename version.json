@@ -1,6 +1,6 @@
 {
-  "version": "2.5",
-  "notes": "v2.5: แปลป้ายร้านค้าและป้ายเมืองภาษาไทยครบทั้ง 10 เมืองแบบคมชัดอ่านง่าย (Armadillo 14 ป้าย + Blackwater 42 ป้าย + Thieves' Landing, Tumbleweed, Chuparosa, Escalera, MacFarlane's Ranch, Rathskeller Fork, Pacific Union, Serendipity — แก้ตัวอักษรแหว่ง/ล้นกรอบทุกจุด) + คงแพตช์ข้อความ/หนังสือพิมพ์/โฆษณา v2.3 ครบ",
+  "version": "2.6",
+  "notes": "v2.6: ปรับป้าย Armadillo (คอกม้า, ร้านขายปืน, ธนาคาร, คลินิก, สถานีรถไฟ) ให้พอดีกรอบ UV ในเกม + แก้ป้ายล้นกรอบใน Blackwater, Chuparosa, Thieves' Landing + เพิ่มป้ายไทยโซนเสริมครบทั้ง Manzanita Post, Casa Madrugada, เรือ Morning Star, ด่านพรมแดนสะพานข้ามแม่น้ำ 3 แห่ง และสุสาน Coot's Chapel (รวม 21 ไฟล์เมือง/โซน + แพตช์ v2.3 ครบ)",
   "files": [
     {
       "name": "strings_android.rpf",
@@ -19,16 +19,60 @@
       "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/blackwater_android.rpf"
     },
     {
+      "name": "butterbridgea_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgea_android.rpf"
+    },
+    {
+      "name": "butterbridgeb_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgeb_android.rpf"
+    },
+    {
+      "name": "butterbridged_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridged_android.rpf"
+    },
+    {
+      "name": "casamadrugada_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/casamadrugada_android.rpf"
+    },
+    {
       "name": "chuparosa_android.rpf",
       "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/chuparosa_android.rpf"
+    },
+    {
+      "name": "coots_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/coots_android.rpf"
     },
     {
       "name": "escalara_android.rpf",
       "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/escalara_android.rpf"
     },
     {
+      "name": "fronterabridgeafter_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgeafter_android.rpf"
+    },
+    {
+      "name": "fronterabridgebefore_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgebefore_android.rpf"
+    },
+    {
       "name": "hennigansranch_android.rpf",
       "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/hennigansranch_android.rpf"
+    },
+    {
+      "name": "manzanita_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/manzanita_android.rpf"
+    },
+    {
+      "name": "morningstar_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/morningstar_android.rpf"
+    },
+    {
+      "name": "ramitabayaafter_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayaafter_android.rpf"
+    },
+    {
+      "name": "ramitabayabefore_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayabefore_android.rpf"
     },
     {
       "name": "rathskellerfork_android.rpf",
@@ -53,8 +97,107 @@
   ],
   "versions": [
     {
+      "version": "2.6",
+      "label": "v2.6 (ล่าสุด — ป้ายไทย 10 เมือง + โซนเสริม 11 แห่ง แก้พอดีกรอบ UV ในเกม)",
+      "notes": "v2.6: ปรับป้าย Armadillo (คอกม้า, ร้านขายปืน, ธนาคาร, คลินิก, สถานีรถไฟ) ให้พอดีกรอบ UV ในเกม + แก้ป้ายล้นกรอบใน Blackwater, Chuparosa, Thieves' Landing + เพิ่มป้ายไทยโซนเสริมครบทั้ง Manzanita Post, Casa Madrugada, เรือ Morning Star, ด่านพรมแดนสะพานข้ามแม่น้ำ 3 แห่ง และสุสาน Coot's Chapel (รวม 21 ไฟล์เมือง/โซน + แพตช์ v2.3 ครบ)",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/flash_android.rpf"
+        },
+        {
+          "name": "armadillo_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf"
+        },
+        {
+          "name": "blackwater_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/blackwater_android.rpf"
+        },
+        {
+          "name": "butterbridgea_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgea_android.rpf"
+        },
+        {
+          "name": "butterbridgeb_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgeb_android.rpf"
+        },
+        {
+          "name": "butterbridged_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridged_android.rpf"
+        },
+        {
+          "name": "casamadrugada_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/casamadrugada_android.rpf"
+        },
+        {
+          "name": "chuparosa_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/chuparosa_android.rpf"
+        },
+        {
+          "name": "coots_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/coots_android.rpf"
+        },
+        {
+          "name": "escalara_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/escalara_android.rpf"
+        },
+        {
+          "name": "fronterabridgeafter_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgeafter_android.rpf"
+        },
+        {
+          "name": "fronterabridgebefore_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgebefore_android.rpf"
+        },
+        {
+          "name": "hennigansranch_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/hennigansranch_android.rpf"
+        },
+        {
+          "name": "manzanita_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/manzanita_android.rpf"
+        },
+        {
+          "name": "morningstar_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/morningstar_android.rpf"
+        },
+        {
+          "name": "ramitabayaafter_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayaafter_android.rpf"
+        },
+        {
+          "name": "ramitabayabefore_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayabefore_android.rpf"
+        },
+        {
+          "name": "rathskellerfork_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rathskellerfork_android.rpf"
+        },
+        {
+          "name": "thieveslanding_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/thieveslanding_android.rpf"
+        },
+        {
+          "name": "tumbleweed_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/tumbleweed_android.rpf"
+        },
+        {
+          "name": "unionpacific_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/unionpacific_android.rpf"
+        },
+        {
+          "name": "wreckserendipity_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/wreckserendipity_android.rpf"
+        }
+      ]
+    },
+    {
       "version": "2.5",
-      "label": "v2.5 (ล่าสุด — ป้ายร้านค้าไทยครบทั้ง 10 เมือง คมชัดไม่ล้นกรอบ)",
+      "label": "v2.5 (ป้าย 10 เมืองรุ่นแรก)",
       "notes": "v2.5: แปลป้ายร้านค้าและป้ายเมืองภาษาไทยครบทั้ง 10 เมืองแบบคมชัดอ่านง่าย (Armadillo 14 ป้าย + Blackwater 42 ป้าย + Thieves' Landing, Tumbleweed, Chuparosa, Escalera, MacFarlane's Ranch, Rathskeller Fork, Pacific Union, Serendipity — แก้ตัวอักษรแหว่ง/ล้นกรอบทุกจุด) + คงแพตช์ข้อความ/หนังสือพิมพ์/โฆษณา v2.3 ครบ",
       "files": [
         {
