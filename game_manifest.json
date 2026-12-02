@@ -2,15 +2,15 @@
   "games": [
     {
       "id": "thaiclean_v3",
-      "title": "RDR1 v1.58 ThaiClean v3.1 (60 FPS ทุกรุ่น + แก้จอย)",
-      "version": "v1.58 ThaiClean-v3.1",
-      "description": "แนะนำ! แปลไทยครบ + ปลดล็อค 60 FPS ครบทุก CPU/GPU + แก้จอดำ Mali + แก้ต่อจอยแผนที่หาย (Direct Link โหลดในตัว + เช็ก SHA-256 อัตโนมัติ)",
+      "title": "RDR1 v1.58 ThaiClean v3.2 (60 FPS ทุกรุ่น + แก้จอดำ/จอย)",
+      "version": "v1.58 ThaiClean-v3.2",
+      "description": "แนะนำ! แปลไทยครบ + ปลดล็อค 60 FPS ครบทุก CPU/GPU + แก้จอดำ PowerVR BXM / Adreno 6xx / Mali + แก้ต่อจอยแผนที่หาย (Direct Link โหลดในตัว + เช็ก SHA-256 อัตโนมัติ)",
       "mode": "direct",
-      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1-v1.58-ThaiClean-v3.1-APKVision60FPS.apks",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1-v1.58-ThaiClean-v3.2-APKVision60FPS.apks",
       "webUrl": "https://gofile.io/d/daavrfOP",
-      "fileName": "RDR1-v1.58-ThaiClean-v3.1-APKVision60FPS.apks",
-      "sizeBytes": 7955507294,
-      "sha256": "31e80727b93eb49793641eae9f47e9ea4ecbc3686e36274d7d06ed776ac5fb0d",
+      "fileName": "RDR1-v1.58-ThaiClean-v3.2-APKVision60FPS.apks",
+      "sizeBytes": 7955507334,
+      "sha256": "ae33694e5302169e182972b4af19b705ecf61d7c2a4e1590d6904703eb5f4119",
       "recommended": true
     },
     {
