@@ -1,14 +1,21 @@
 {
-  "versionCode": 40,
-  "versionName": "5.0",
+  "versionCode": 41,
+  "versionName": "5.1",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19437179,
-  "changelog": "• แยกแท็บ '🇹🇭 แพตช์ไทย' และ '🧩 ม็อดเสริม' ออกจากกันชัดเจน (ม็อดเสริมเลือกติดตั้งเอง ไม่ติดตั้งอัตโนมัติ)\n• เพิ่มม็อดควันปลายกระบอกปืน (Gun Barrel Smoke) ในตัว 0 MB ผสานกับกราฟิกทุกโหมดอัตโนมัติ + ม็อดมุมกล้อง RDR2 / Ragdoll / ป้ายไทย 21 โซน / ฉาก HD / ชุดจอห์น RDR2 พร้อมคำเตือนสเปก\n• เพิ่มปุ่ม '⏸️ ปิดชั่วคราว / ▶️ เปิดใช้งาน' (.rpf.disabled) คู่กับ '🗑️ ลบไฟล์ถาวร' โดยไม่ต้องโหลดม็อดใหม่\n• ปรับเป้าหมายเฟรมเรตเหลือเฉพาะ 30 / 40 / 60 FPS เพื่อความเสถียร + คงการแก้บั๊ก Vulkan/GPU จอดำบน PowerVR, Adreno 6xx, Mali จาก v4.8–v4.9",
+  "changelog": "• เพิ่มตัวเลือกม็อดฉาก & แผนที่ HD ครบ 3 แบบ (HD เต็ม ASTC 4x4 แนะนำ / Lite ประหยัดแรม ASTC 6x6-8x8 / ต้นฉบับ PC DXT) พร้อมระบบจำแนกเวอร์ชันจากขนาดไฟล์\n• ป้องกันโปรไฟล์ Adreno 700–739 (Adreno 720/732) บังคับ Bilinear + UseDepthCopy อัตโนมัติ ลดอาการภาพแตก\n• ตรวจจับบิลด์ตัวเกม ThaiClean v3.2 แยกจาก v3.1 ในหน้าตัวเกมและ Log\n• อัปเกรดระบบวิเคราะห์ Log อัตโนมัติ: แสดงสถานะม็อดควันปืน, แยกรายการม็อดที่ปิดชั่วคราว (.disabled) และแจ้งเตือนม็อด DXT หากพบอาการกระตุก",
   "versions": [
+    {
+      "versionCode": 41,
+      "versionName": "5.1",
+      "label": "v5.1 (ล่าสุด — ม็อดฉาก HD ASTC 4x4 & Lite + ป้องกัน Adreno 720/732 + ตรวจ v3.2)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.1.apk",
+      "sizeBytes": 19437179
+    },
     {
       "versionCode": 40,
       "versionName": "5.0",
-      "label": "v5.0 (ล่าสุด — แยกแท็บม็อดเสริม + ควันปืน 0 MB + เปิด/ปิดม็อดชั่วคราว)",
+      "label": "v5.0 (แยกแท็บม็อดเสริม + ควันปืน 0 MB + เปิด/ปิดม็อดชั่วคราว)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.0.apk",
       "sizeBytes": 19437179
     },
