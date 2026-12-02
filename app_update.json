@@ -1,14 +1,21 @@
 {
-  "versionCode": 37,
-  "versionName": "4.7",
+  "versionCode": 40,
+  "versionName": "5.0",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19412360,
-  "changelog": "• เพิ่มระบบตรวจจับบิลด์ตัวเกม RDR1 อัตโนมัติ (แยก ThaiClean v3.1 / v4 / v3 / v2 / Original) แสดงในหน้าแท็บ 'ตัวเกม', หน้า 'ตั้งค่า' และแนบในรายงาน Log\n• แนะนำอัปเดตเป็น ThaiClean v3.1 อัตโนมัติในหน้าวิเคราะห์ Log หากตรวจพบตัวเกม v3 หรือ v2 รุ่นเก่า\n• คงการแก้ไขทั้งหมดของ v4.6 (useSwappy บน ARM Mali/MediaTek Android 16 + รองรับ 60/90/120/144 FPS)",
+  "sizeBytes": 19437179,
+  "changelog": "• แยกแท็บ '🇹🇭 แพตช์ไทย' และ '🧩 ม็อดเสริม' ออกจากกันชัดเจน (ม็อดเสริมเลือกติดตั้งเอง ไม่ติดตั้งอัตโนมัติ)\n• เพิ่มม็อดควันปลายกระบอกปืน (Gun Barrel Smoke) ในตัว 0 MB ผสานกับกราฟิกทุกโหมดอัตโนมัติ + ม็อดมุมกล้อง RDR2 / Ragdoll / ป้ายไทย 21 โซน / ฉาก HD / ชุดจอห์น RDR2 พร้อมคำเตือนสเปก\n• เพิ่มปุ่ม '⏸️ ปิดชั่วคราว / ▶️ เปิดใช้งาน' (.rpf.disabled) คู่กับ '🗑️ ลบไฟล์ถาวร' โดยไม่ต้องโหลดม็อดใหม่\n• ปรับเป้าหมายเฟรมเรตเหลือเฉพาะ 30 / 40 / 60 FPS เพื่อความเสถียร + คงการแก้บั๊ก Vulkan/GPU จอดำบน PowerVR, Adreno 6xx, Mali จาก v4.8–v4.9",
   "versions": [
+    {
+      "versionCode": 40,
+      "versionName": "5.0",
+      "label": "v5.0 (ล่าสุด — แยกแท็บม็อดเสริม + ควันปืน 0 MB + เปิด/ปิดม็อดชั่วคราว)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.0.apk",
+      "sizeBytes": 19437179
+    },
     {
       "versionCode": 37,
       "versionName": "4.7",
-      "label": "v4.7 (ล่าสุด — ตรวจจับบิลด์ตัวเกม v3.1/v4/v3/v2 + แนบใน Log)",
+      "label": "v4.7 (ตรวจจับบิลด์ตัวเกม v3.1/v4/v3/v2 + แนบใน Log)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.7.apk",
       "sizeBytes": 19412360
     },
