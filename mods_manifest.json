@@ -1,0 +1,179 @@
+{
+  "mods": [
+    {
+      "id": "rdr2_camera",
+      "title": "🎥 ม็อดมุมกล้องสไตล์ RDR2",
+      "source": "Modpack by Nothing (Nexus #721)",
+      "risk": "safe",
+      "description": "ปรับระยะและมุมกล้องขณะเดิน ขี่ม้า และเล็งปืนให้ใกล้เคียง RDR2",
+      "warning": "",
+      "files": [
+        {
+          "name": "camera_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/camera_android.rpf",
+          "sizeBytes": 1320960
+        }
+      ]
+    },
+    {
+      "id": "realistic_ragdoll",
+      "title": "💥 ม็อดฟิสิกส์ Ragdoll สมจริง (Euphoria)",
+      "source": "Modpack by Nothing / Mustard67l",
+      "risk": "safe",
+      "description": "ปรับฟิสิกส์การล้มและแรงกระแทกของตัวละครให้สมจริงยิ่งขึ้น",
+      "warning": "",
+      "files": [
+        {
+          "name": "naturalmotion_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/naturalmotion_android.rpf",
+          "sizeBytes": 831488
+        }
+      ]
+    },
+    {
+      "id": "thai_signs_21",
+      "title": "🪧 ป้ายร้านค้า & ป้ายเมืองภาษาไทย (21 โซน)",
+      "source": "อยากแปลเล่นเองK (v2.6.3)",
+      "risk": "safe",
+      "description": "แปลป้ายร้านค้าและป้ายสถานที่ภาษาไทยครบ 10 เมืองหลัก + 11 โซนเสริม (Armadillo, Blackwater, Thieves' Landing, Tumbleweed, Chuparosa, Escalera, Manzanita Post, สะพาน ฯลฯ)",
+      "warning": "",
+      "files": [
+        {
+          "name": "armadillo_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf",
+          "sizeBytes": 21164256
+        },
+        {
+          "name": "blackwater_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/blackwater_android.rpf",
+          "sizeBytes": 46098352
+        },
+        {
+          "name": "butterbridgea_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgea_android.rpf",
+          "sizeBytes": 1425856
+        },
+        {
+          "name": "butterbridgeb_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgeb_android.rpf",
+          "sizeBytes": 1308992
+        },
+        {
+          "name": "butterbridged_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridged_android.rpf",
+          "sizeBytes": 700736
+        },
+        {
+          "name": "casamadrugada_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/casamadrugada_android.rpf",
+          "sizeBytes": 16318640
+        },
+        {
+          "name": "chuparosa_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/chuparosa_android.rpf",
+          "sizeBytes": 23583824
+        },
+        {
+          "name": "coots_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/coots_android.rpf",
+          "sizeBytes": 6532480
+        },
+        {
+          "name": "escalara_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/escalara_android.rpf",
+          "sizeBytes": 27661088
+        },
+        {
+          "name": "fronterabridgeafter_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgeafter_android.rpf",
+          "sizeBytes": 1917328
+        },
+        {
+          "name": "fronterabridgebefore_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgebefore_android.rpf",
+          "sizeBytes": 2069040
+        },
+        {
+          "name": "hennigansranch_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/hennigansranch_android.rpf",
+          "sizeBytes": 20445024
+        },
+        {
+          "name": "manzanita_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/manzanita_android.rpf",
+          "sizeBytes": 8674960
+        },
+        {
+          "name": "morningstar_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/morningstar_android.rpf",
+          "sizeBytes": 2611648
+        },
+        {
+          "name": "ramitabayaafter_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayaafter_android.rpf",
+          "sizeBytes": 1251776
+        },
+        {
+          "name": "ramitabayabefore_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayabefore_android.rpf",
+          "sizeBytes": 1722912
+        },
+        {
+          "name": "rathskellerfork_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rathskellerfork_android.rpf",
+          "sizeBytes": 9678384
+        },
+        {
+          "name": "thieveslanding_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/thieveslanding_android.rpf",
+          "sizeBytes": 30400880
+        },
+        {
+          "name": "tumbleweed_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/tumbleweed_android.rpf",
+          "sizeBytes": 23989840
+        },
+        {
+          "name": "unionpacific_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/unionpacific_android.rpf",
+          "sizeBytes": 15874272
+        },
+        {
+          "name": "wreckserendipity_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/wreckserendipity_android.rpf",
+          "sizeBytes": 7453472
+        }
+      ]
+    },
+    {
+      "id": "hd_world_mapres",
+      "title": "🌿 ม็อดฉาก & หญ้าเขียว HD (Reality Redemption)",
+      "source": "Modpack by Nothing (Nexus #721)",
+      "risk": "warn",
+      "description": "ปรับหญ้าเขียวและพื้นผิวสภาพแวดล้อมให้คมชัดขึ้น (ไม่ขัดกับกราฟิก/แพตช์ไทย)",
+      "warning": "⚠️ ใช้เท็กซ์เจอร์ PC (DXT) ขนาด ~305 MB — แนะนำเครื่อง RAM 8–12 GB+ อาจกินแรมเพิ่มหรือเฟรมตกในบางพื้นที่ (หากกระตุกสามารถกดถอนการติดตั้งได้ทันที)",
+      "files": [
+        {
+          "name": "mapres_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/mapres_android.rpf",
+          "sizeBytes": 319332352
+        }
+      ]
+    },
+    {
+      "id": "rdr2_outfits_fragments",
+      "title": "🤠 ม็อดชุดจอห์น RDR2 / Poncho / สูท & โมเดล",
+      "source": "Modpack by Nothing (Nexus #721)",
+      "risk": "high",
+      "description": "เพิ่มชุดจอห์นสไตล์ RDR2, เสื้อคลุม Poncho, สูทดำ, โมเดลอาวุธและม้า (ไม่ขัดกับกราฟิก/แพตช์ไทย)",
+      "warning": "🚨 ไฟล์ใหญ่มาก (~1.97 GB) และใช้เท็กซ์เจอร์ PC (DXT) — แนะนำเครื่อง RAM 12 GB+ และพื้นที่ว่างอย่างน้อย 2.5 GB เสี่ยงเด้งหลุด (OOM) หรือกระตุกบนเครื่องแรม 6–8 GB (ถอนการติดตั้งได้ทุกเมื่อ)",
+      "files": [
+        {
+          "name": "fragments_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/fragments_android.rpf",
+          "sizeBytes": 2066991104
+        }
+      ]
+    }
+  ]
+}
