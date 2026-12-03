@@ -1,16 +1,16 @@
 {
-  "versionCode": 42,
-  "versionName": "5.2",
+  "versionCode": 43,
+  "versionName": "5.3",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19437179,
-  "changelog": "• เพิ่มตัววัดอุณหภูมิเครื่องมุมจอ (°C) คู่กับ FPS ในตัวเกม ThaiClean v3.3 พร้อมสวิตช์เปิด-ปิดแยกในหน้าตั้งค่า + แนบใน Log\n• แก้บัคม็อดฉาก/แผนที่ HD ทั้ง 3 แบบ (ASTC 4x4 ไม่เด้งหน้า Legal, Lite แผนที่ไม่เป็นเส้น, คืนหิมะ Tall Trees ทั้งหมด และเก็บ alpha 1-bit ของชุด)\n• แก้เด้ง OOM บนเครื่อง RAM 6–8 GB / Adreno 6xx (เพิ่ม LowPrecisionIntermediate ใน Boost/Lite/Ultra-Lite, ลบ useSwappy ออกจาก Adreno6xx_Low + เพิ่ม MipDropCount=1)\n• ตรวจจับบิลด์ตัวเกม ThaiClean v3.3 (ปิดระบบลดเฟรมตามความร้อนอัตโนมัติ)",
+  "sizeBytes": 19305531,
+  "changelog": "• เพิ่มตัวเลือกสลับภาษาในเกม (ภาษาไทย / English) ในตัวจัดการ + ส่งรายงานภาษาใน Log\n• แก้บัคปิดลบรอยหยัก (AA) ไม่ได้ และลบตัวเลือก Max Lights ที่ไม่ตรงกับตัวเกม\n• อัปเดตแพ็คป้ายไทยเป็น 20 โซน (คงเดิมสุสาน Coot's Chapel แก้บัคป้ายหลุมศพ) และลบไฟล์เก่าอัตโนมัติ\n• ลบม็อดฉาก HD เต็มที่เสี่ยงเด้งออก เหลือรุ่น ASTC Lite แนะนำ + เสริมแก้ Mali กระพริบ",
   "versions": [
     {
-      "versionCode": 42,
-      "versionName": "5.2",
-      "label": "v5.2 (ล่าสุด — วัดอุณหภูมิ + แก้ม็อดฉาก/หิมะ/แผนที่/Adreno OOM + ตรวจ v3.3)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.2.apk",
-      "sizeBytes": 19437179
+      "versionCode": 43,
+      "versionName": "5.3",
+      "label": "v5.3 (ล่าสุด — สลับภาษาในเกม + แก้บัค AA/สุสาน/Mali + รองรับ v3.4)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.3.apk",
+      "sizeBytes": 19305531
     },
     {
       "versionCode": 41,
