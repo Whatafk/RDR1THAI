@@ -2,15 +2,15 @@
   "games": [
     {
       "id": "thaiclean_v3",
-      "title": "RDR1 v1.58 ThaiClean v3.3 (60 FPS ทุกรุ่น + กันลดเฟรมร้อน + วัดอุณหภูมิ)",
-      "version": "v1.58 ThaiClean-v3.3",
-      "description": "แนะนำ! แปลไทยครบ + ปลดล็อค 60 FPS ทุกรุ่น + ปิดลดสเกล/เฟรมตามความร้อน (Thermal Bypass) + ตัววัดอุณหภูมิมุมจอคู่กับ FPS + แก้ Adreno 6xx/PowerVR/Mali เสถียรไม่เด้ง (Direct Link โหลดในตัว + เช็ก SHA-256)",
+      "title": "RDR1 v1.58 ThaiClean v3.4 (60 FPS + เปลี่ยนภาษาในแอป + ลื่นขึ้น)",
+      "version": "v1.58 ThaiClean-v3.4",
+      "description": "แนะนำ! แปลไทยครบ + เปิดเกมเป็นภาษาไทยทันที (แก้ Android 13–16 บางรุ่นไม่ติดไทย + สลับไทย/Eng ในตัวจัดการ) + ปลดล็อก 60 FPS + Thermal Bypass + วัดอุณหภูมิแบบไม่หน่วงเฟรม (Direct Link โหลดในตัว + เช็ก SHA-256)",
       "mode": "direct",
-      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1-v1.58-ThaiClean-v3.3-APKVision60FPS.apks",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1-v1.58-ThaiClean-v3.4-APKVision60FPS.apks",
       "webUrl": "https://gofile.io/d/daavrfOP",
-      "fileName": "RDR1-v1.58-ThaiClean-v3.3-APKVision60FPS.apks",
-      "sizeBytes": 7955507314,
-      "sha256": "66559bbdd08ab869b7f01715de5dd074ebf3362592ef56c75ffa7ea6b205f5e1",
+      "fileName": "RDR1-v1.58-ThaiClean-v3.4-APKVision60FPS.apks",
+      "sizeBytes": 7955523598,
+      "sha256": "8b37581b959bcd952bda8077587c7b2b501ebabba4f2629de0d32aa7b6c7363d",
       "recommended": true
     },
     {
