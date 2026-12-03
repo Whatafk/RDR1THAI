@@ -150,13 +150,13 @@
       "title": "🌿 ม็อดฉาก & แผนที่ HD เต็ม (ASTC 4x4 แนะนำ)",
       "source": "Modpack by Nothing (แปลงเป็น ASTC 4x4 มือถือ)",
       "risk": "safe",
-      "description": "ปรับหญ้า พื้นดิน แผนที่ และ HUD ให้คมชัดระดับ PC โดยใช้เท็กซ์เจอร์ ASTC 4x4 แท้ของมือถือ (GPU ถอดรหัสโดยตรง ลื่นและเสถียรกว่าตัว PC DXT)",
+      "description": "ปรับหญ้า พื้นดิน แผนที่ และ HUD ให้คมชัดระดับ PC โดยใช้เท็กซ์เจอร์ ASTC 4x4 แท้ของมือถือ (แก้บัคเด้ง, หิมะหาย, แผนที่เป็นเส้น และอัลฟ่าชุดแล้ว)",
       "warning": "",
       "files": [
         {
           "name": "mapres_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/mapres_android_astc_hd.rpf",
-          "sizeBytes": 351008304
+          "sizeBytes": 277464624
         }
       ]
     },
@@ -165,13 +165,13 @@
       "title": "🌿 ม็อดฉาก & แผนที่ HD — Lite ประหยัดแรม (ASTC 6x6/8x8)",
       "source": "Modpack by Nothing (แปลงเป็น ASTC Lite มือถือ)",
       "risk": "safe",
-      "description": "ปรับหญ้าและฉากให้สวยขึ้นแบบประหยัดขนาด & แรม (~174 MB) ใช้เท็กซ์เจอร์ ASTC 6x6/8x8 แท้ เหมาะกับเครื่อง RAM 6–8 GB",
+      "description": "ปรับหญ้าและฉากให้สวยขึ้นแบบประหยัดขนาด & แรม (~174 MB) ใช้เท็กซ์เจอร์ ASTC 6x6/8x8 แท้ (แก้บัคแผนที่เป็นเส้น, หิมะหาย และชุดสีเพี้ยนแล้ว)",
       "warning": "",
       "files": [
         {
           "name": "mapres_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/mapres_android_astc_lite.rpf",
-          "sizeBytes": 182527536
+          "sizeBytes": 182881840
         }
       ]
     },
@@ -180,13 +180,13 @@
       "title": "🌿 ม็อดฉาก & แผนที่ HD — ต้นฉบับ PC (DXT)",
       "source": "Modpack by Nothing (Nexus #721)",
       "risk": "warn",
-      "description": "ไฟล์ต้นฉบับ PC (DXT) จาก Modpack โดยตรง ~305 MB",
+      "description": "ไฟล์ต้นฉบับ PC (DXT) จาก Modpack โดยตรง ~304 MB (แก้บัคหิมะหายใน Tall Trees แล้ว)",
       "warning": "⚠️ ใช้เท็กซ์เจอร์ PC (DXT) — มือถือต้องถอดรหัสผ่าน CPU อาจทำให้ FPS ตกหรือกินแรมเพิ่ม (แนะนำใช้รุ่น ASTC 4x4 หรือ ASTC Lite ด้านบนแทน)",
       "files": [
         {
           "name": "mapres_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/mapres_android.rpf",
-          "sizeBytes": 319332352
+          "sizeBytes": 318672896
         }
       ]
     },
