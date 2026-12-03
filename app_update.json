@@ -1,10 +1,17 @@
 {
-  "versionCode": 41,
-  "versionName": "5.1",
+  "versionCode": 42,
+  "versionName": "5.2",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19437179,
-  "changelog": "• เพิ่มตัวเลือกม็อดฉาก & แผนที่ HD ครบ 3 แบบ (HD เต็ม ASTC 4x4 แนะนำ / Lite ประหยัดแรม ASTC 6x6-8x8 / ต้นฉบับ PC DXT) พร้อมระบบจำแนกเวอร์ชันจากขนาดไฟล์\n• ป้องกันโปรไฟล์ Adreno 700–739 (Adreno 720/732) บังคับ Bilinear + UseDepthCopy อัตโนมัติ ลดอาการภาพแตก\n• ตรวจจับบิลด์ตัวเกม ThaiClean v3.2 แยกจาก v3.1 ในหน้าตัวเกมและ Log\n• อัปเกรดระบบวิเคราะห์ Log อัตโนมัติ: แสดงสถานะม็อดควันปืน, แยกรายการม็อดที่ปิดชั่วคราว (.disabled) และแจ้งเตือนม็อด DXT หากพบอาการกระตุก",
+  "changelog": "• เพิ่มตัววัดอุณหภูมิเครื่องมุมจอ (°C) คู่กับ FPS ในตัวเกม ThaiClean v3.3 พร้อมสวิตช์เปิด-ปิดแยกในหน้าตั้งค่า + แนบใน Log\n• แก้บัคม็อดฉาก/แผนที่ HD ทั้ง 3 แบบ (ASTC 4x4 ไม่เด้งหน้า Legal, Lite แผนที่ไม่เป็นเส้น, คืนหิมะ Tall Trees ทั้งหมด และเก็บ alpha 1-bit ของชุด)\n• แก้เด้ง OOM บนเครื่อง RAM 6–8 GB / Adreno 6xx (เพิ่ม LowPrecisionIntermediate ใน Boost/Lite/Ultra-Lite, ลบ useSwappy ออกจาก Adreno6xx_Low + เพิ่ม MipDropCount=1)\n• ตรวจจับบิลด์ตัวเกม ThaiClean v3.3 (ปิดระบบลดเฟรมตามความร้อนอัตโนมัติ)",
   "versions": [
+    {
+      "versionCode": 42,
+      "versionName": "5.2",
+      "label": "v5.2 (ล่าสุด — วัดอุณหภูมิ + แก้ม็อดฉาก/หิมะ/แผนที่/Adreno OOM + ตรวจ v3.3)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.2.apk",
+      "sizeBytes": 19437179
+    },
     {
       "versionCode": 41,
       "versionName": "5.1",
