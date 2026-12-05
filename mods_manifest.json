@@ -156,21 +156,6 @@
       ]
     },
     {
-      "id": "hd_world_mapres",
-      "title": "🌿 ม็อดฉาก & แผนที่ HD — ต้นฉบับ PC (DXT)",
-      "source": "Modpack by Nothing (Nexus #721)",
-      "risk": "warn",
-      "description": "ไฟล์ต้นฉบับ PC (DXT) จาก Modpack โดยตรง ~304 MB (แก้บัคหิมะหายใน Tall Trees แล้ว)",
-      "warning": "⚠️ ใช้เท็กซ์เจอร์ PC (DXT) — มือถือต้องถอดรหัสผ่าน CPU อาจทำให้ FPS ตกหรือกินแรมเพิ่ม (แนะนำใช้รุ่น ASTC Lite ด้านบนแทน)",
-      "files": [
-        {
-          "name": "mapres_android.rpf",
-          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/mapres_android.rpf",
-          "sizeBytes": 318672896
-        }
-      ]
-    },
-    {
       "id": "rdr2_outfits_fragments",
       "title": "🤠 ม็อดชุดจอห์น RDR2 / Poncho / สูท & โมเดล",
       "source": "Modpack by Nothing (Nexus #721)",
