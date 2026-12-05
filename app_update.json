@@ -1,10 +1,17 @@
 {
-  "versionCode": 43,
-  "versionName": "5.3",
+  "versionCode": 44,
+  "versionName": "5.4",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19436986,
-  "changelog": "• เพิ่มตัวเลือกสลับภาษาในเกม (ภาษาไทย / English) ในตัวจัดการ + ส่งรายงานภาษาใน Log\n• แก้บัคปิดลบรอยหยัก (AA) ไม่ได้ และลบตัวเลือก Max Lights ที่ไม่ตรงกับตัวเกม\n• อัปเดตแพ็คป้ายไทยเป็น 20 โซน (คงเดิมสุสาน Coot's Chapel แก้บัคป้ายหลุมศพ) และลบไฟล์เก่าอัตโนมัติ\n• ลบม็อดฉาก HD เต็มที่เสี่ยงเด้งออก เหลือรุ่น ASTC Lite แนะนำ + เสริมแก้ Mali กระพริบ",
+  "changelog": "• ล้างไฟล์ม็อดที่ทำให้เด้ง/แสงเพี้ยนอัตโนมัติตั้งแต่เปิดแอปและตอนกดเข้าเกม (เช่น coots_android.rpf และ mapres รุ่น PC DXT / ASTC HD)\n• ลบม็อดฉาก HD รุ่น PC (DXT 304 MB) ออกจากรายการม็อดเสริมเพื่อป้องกันการเด้งบน Mali/MediaTek (แนะนำใช้รุ่น ASTC Lite แทน)\n• รวมแพ็คป้ายไทย 20 โซน (คงเดิมสุสาน Coot's Chapel) และแก้ไขไฟล์เซฟ 100% ครบทั้ง 5 ไฟล์",
   "versions": [
+    {
+      "versionCode": 44,
+      "versionName": "5.4",
+      "label": "v5.4 (ล่าสุด — ล้างม็อดเด้ง/สุสานอัตโนมัติ + เซฟ 100% ครบ)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.4.apk",
+      "sizeBytes": 19436986
+    },
     {
       "versionCode": 43,
       "versionName": "5.3",
