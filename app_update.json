@@ -1,10 +1,17 @@
 {
-  "versionCode": 46,
-  "versionName": "5.6",
+  "versionCode": 47,
+  "versionName": "6.0",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19445371,
-  "changelog": "• เพิ่มโหมดกราฟิกใหม่: 🟣 480p Super-Lite (สเปกต่ำสุดๆ — สูตร 0.70x + เงา 384 + hdr=0 + MipDrop)\n• UI สะอาดตา ย้ายคำอธิบายเข้าปุ่ม ? + แยกหน้า '🛠️ แจ้งปัญหา & ส่ง Log'\n• เพิ่มปุ่ม '⏸️ ปิด/เปิดม็อดไทยชั่วคราว' ในแท็บแพตช์ไทย (ไม่ต้องลบและไม่ต้องโหลดใหม่)\n• อัปเดตลิงก์ Discord ใหม่ (https://discord.gg/6XMzQkUCYn) และเช็กสถานะม็อดไทยตรงกับตัวเกม v4.0",
+  "changelog": "• ปรับโฉม UI ใหม่ทั้งหมด (Dark Western Material 3): ปุ่มไอคอนวงกลมบนแถบด้านบนไม่ล้นจอ + ชิปอาการแบบกดเลือก + แอนิเมชันกดเด้งและสลับแท็บลื่นๆ\n• โหมดใหม่ 🟣 480p Super-Lite (ปลอดภัย 100% ไม่เด้ง — 720p UI + 482p 3D + hdr=0 + MaxShadowMapSize=512 + MipDrop=1)\n• นำม็อดฉาก & หญ้าเขียว HD (PC DXT ต้นฉบับ 304 MB) กลับมาในคลังม็อดเสริมให้เลือกโหลดได้แล้ว\n• คงปุ่มเปิด/ปิดม็อดไทยชั่วคราว + หน้าแจ้งปัญหาแยก + ลิงก์ Discord ใหม่ (https://discord.gg/6XMzQkUCYn)",
   "versions": [
+    {
+      "versionCode": 47,
+      "versionName": "6.0",
+      "label": "v6.0 (ล่าสุด — UI โฉมใหม่ + แอนิเมชัน + 480p ไม่เด้ง + คืนม็อดฉาก PC DXT)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v6.0.apk",
+      "sizeBytes": 19445371
+    },
     {
       "versionCode": 46,
       "versionName": "5.6",
