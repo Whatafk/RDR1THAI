@@ -1,10 +1,17 @@
 {
-  "versionCode": 44,
-  "versionName": "5.4",
+  "versionCode": 45,
+  "versionName": "5.5",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19436986,
-  "changelog": "• ล้างไฟล์ม็อดที่ทำให้เด้ง/แสงเพี้ยนอัตโนมัติตั้งแต่เปิดแอปและตอนกดเข้าเกม (เช่น coots_android.rpf และ mapres รุ่น PC DXT / ASTC HD)\n• ลบม็อดฉาก HD รุ่น PC (DXT 304 MB) ออกจากรายการม็อดเสริมเพื่อป้องกันการเด้งบน Mali/MediaTek (แนะนำใช้รุ่น ASTC Lite แทน)\n• รวมแพ็คป้ายไทย 20 โซน (คงเดิมสุสาน Coot's Chapel) และแก้ไขไฟล์เซฟ 100% ครบทั้ง 5 ไฟล์",
+  "sizeBytes": 19445371,
+  "changelog": "• ปรับ UI ให้สะอาดตา ย้ายคำอธิบายและคำเตือนเข้าปุ่มไอคอน ?\n• แยกหน้า '🛠️ แจ้งปัญหา & ส่ง Log' ออกมาเฉพาะบนแถบด้านบน\n• เพิ่มปุ่ม '⏸️ ปิด/เปิดม็อดไทยชั่วคราว' ในแท็บแพตช์ไทย (ไม่ต้องลบและไม่ต้องโหลดใหม่)\n• อัปเดตลิงก์ Discord ใหม่ (https://discord.gg/6XMzQkUCYn) และเช็กสถานะม็อดไทยตรงกับตัวเกม v4.0",
   "versions": [
+    {
+      "versionCode": 45,
+      "versionName": "5.5",
+      "label": "v5.5 (ล่าสุด — UI สะอาดตา + ปุ่มเปิด/ปิดม็อดไทย + แยกหน้าแจ้งปัญหา)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.5.apk",
+      "sizeBytes": 19445371
+    },
     {
       "versionCode": 44,
       "versionName": "5.4",
