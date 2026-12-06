@@ -1,6 +1,6 @@
 {
-  "version": "2.6.3",
-  "notes": "v2.6.3: แก้ป้ายแนวตั้งกลับหัวใน Blackwater (ภัตตาคารแบล็กวอเตอร์ / ห้องพักและห้องอาบน้ำ / เฟอร์นิเจอร์) และ Escalera (พิสโตเลโร) + บีบอัด Blackwater ด้วย ASTC THOROUGH คมชัดขึ้น + คงป้ายไทยครบ 21 โซน & แพตช์ v2.3 ครบ",
+  "version": "2.6.4",
+  "notes": "v2.6.4: แก้สุสาน Coot's Chapel ภาพกระพริบ (ตัด coots_android.rpf ออก คงเดิมตามต้นฉบับ) + แก้ตัวอักษรป้ายหลุมศพทุกสุสานกลับเป็นต้นฉบับสมบูรณ์ (แก้ graveyards-jp.nst)",
   "files": [
     {
       "name": "strings_android.rpf",
@@ -37,10 +37,6 @@
     {
       "name": "chuparosa_android.rpf",
       "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/chuparosa_android.rpf"
-    },
-    {
-      "name": "coots_android.rpf",
-      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/coots_android.rpf"
     },
     {
       "name": "escalara_android.rpf",
@@ -96,6 +92,101 @@
     }
   ],
   "versions": [
+    {
+      "version": "2.6.4",
+      "label": "v2.6.4 (ล่าสุด — แก้สุสาน Coot's Chapel ภาพกระพริบ + ตัวอักษรหลุมศพทุกสุสาน)",
+      "notes": "v2.6.4: แก้สุสาน Coot's Chapel ภาพกระพริบ (ตัด coots_android.rpf ออก คงเดิมตามต้นฉบับ) + แก้ตัวอักษรป้ายหลุมศพทุกสุสานกลับเป็นต้นฉบับสมบูรณ์ (แก้ graveyards-jp.nst)",
+      "files": [
+        {
+          "name": "strings_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/strings_android.rpf"
+        },
+        {
+          "name": "flash_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/flash_android.rpf"
+        },
+        {
+          "name": "armadillo_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf"
+        },
+        {
+          "name": "blackwater_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/blackwater_android.rpf"
+        },
+        {
+          "name": "butterbridgea_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgea_android.rpf"
+        },
+        {
+          "name": "butterbridgeb_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridgeb_android.rpf"
+        },
+        {
+          "name": "butterbridged_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/butterbridged_android.rpf"
+        },
+        {
+          "name": "casamadrugada_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/casamadrugada_android.rpf"
+        },
+        {
+          "name": "chuparosa_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/chuparosa_android.rpf"
+        },
+        {
+          "name": "escalara_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/escalara_android.rpf"
+        },
+        {
+          "name": "fronterabridgeafter_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgeafter_android.rpf"
+        },
+        {
+          "name": "fronterabridgebefore_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/fronterabridgebefore_android.rpf"
+        },
+        {
+          "name": "hennigansranch_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/hennigansranch_android.rpf"
+        },
+        {
+          "name": "manzanita_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/manzanita_android.rpf"
+        },
+        {
+          "name": "morningstar_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/morningstar_android.rpf"
+        },
+        {
+          "name": "ramitabayaafter_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayaafter_android.rpf"
+        },
+        {
+          "name": "ramitabayabefore_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/ramitabayabefore_android.rpf"
+        },
+        {
+          "name": "rathskellerfork_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rathskellerfork_android.rpf"
+        },
+        {
+          "name": "thieveslanding_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/thieveslanding_android.rpf"
+        },
+        {
+          "name": "tumbleweed_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/tumbleweed_android.rpf"
+        },
+        {
+          "name": "unionpacific_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/unionpacific_android.rpf"
+        },
+        {
+          "name": "wreckserendipity_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/wreckserendipity_android.rpf"
+        }
+      ]
+    },
     {
       "version": "2.6.3",
       "label": "v2.6.3 (ล่าสุด — แก้ป้ายแนวตั้งกลับหัว Blackwater & Escalera + คมชัด ASTC THOROUGH)",
