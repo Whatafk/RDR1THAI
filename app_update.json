@@ -1,10 +1,17 @@
 {
-  "versionCode": 45,
-  "versionName": "5.5",
+  "versionCode": 46,
+  "versionName": "5.6",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19445371,
-  "changelog": "• ปรับ UI ให้สะอาดตา ย้ายคำอธิบายและคำเตือนเข้าปุ่มไอคอน ?\n• แยกหน้า '🛠️ แจ้งปัญหา & ส่ง Log' ออกมาเฉพาะบนแถบด้านบน\n• เพิ่มปุ่ม '⏸️ ปิด/เปิดม็อดไทยชั่วคราว' ในแท็บแพตช์ไทย (ไม่ต้องลบและไม่ต้องโหลดใหม่)\n• อัปเดตลิงก์ Discord ใหม่ (https://discord.gg/6XMzQkUCYn) และเช็กสถานะม็อดไทยตรงกับตัวเกม v4.0",
+  "changelog": "• เพิ่มโหมดกราฟิกใหม่: 🟣 480p Super-Lite (สเปกต่ำสุดๆ — สูตร 0.70x + เงา 384 + hdr=0 + MipDrop)\n• UI สะอาดตา ย้ายคำอธิบายเข้าปุ่ม ? + แยกหน้า '🛠️ แจ้งปัญหา & ส่ง Log'\n• เพิ่มปุ่ม '⏸️ ปิด/เปิดม็อดไทยชั่วคราว' ในแท็บแพตช์ไทย (ไม่ต้องลบและไม่ต้องโหลดใหม่)\n• อัปเดตลิงก์ Discord ใหม่ (https://discord.gg/6XMzQkUCYn) และเช็กสถานะม็อดไทยตรงกับตัวเกม v4.0",
   "versions": [
+    {
+      "versionCode": 46,
+      "versionName": "5.6",
+      "label": "v5.6 (ล่าสุด — เพิ่มโหมด 480p Super-Lite สเปกต่ำ + UI สะอาดตา + ปิดม็อดไทยชั่วคราว)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v5.6.apk",
+      "sizeBytes": 19445371
+    },
     {
       "versionCode": 45,
       "versionName": "5.5",
