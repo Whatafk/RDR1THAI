@@ -1,10 +1,17 @@
 {
-  "versionCode": 47,
-  "versionName": "6.0",
+  "versionCode": 48,
+  "versionName": "6.1",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19445371,
-  "changelog": "• ปรับโฉม UI ใหม่ทั้งหมด (Dark Western Material 3): ปุ่มไอคอนวงกลมบนแถบด้านบนไม่ล้นจอ + ชิปอาการแบบกดเลือก + แอนิเมชันกดเด้งและสลับแท็บลื่นๆ\n• โหมดใหม่ 🟣 480p Super-Lite (ปลอดภัย 100% ไม่เด้ง — 720p UI + 482p 3D + hdr=0 + MaxShadowMapSize=512 + MipDrop=1)\n• นำม็อดฉาก & หญ้าเขียว HD (PC DXT ต้นฉบับ 304 MB) กลับมาในคลังม็อดเสริมให้เลือกโหลดได้แล้ว\n• คงปุ่มเปิด/ปิดม็อดไทยชั่วคราว + หน้าแจ้งปัญหาแยก + ลิงก์ Discord ใหม่ (https://discord.gg/6XMzQkUCYn)",
+  "sizeBytes": 19449467,
+  "changelog": "• 🛡️ ระบบ Auto-Heal & Auto-Safe Mode ใหม่: ตรวจเช็กไฟล์ last_crash.log และชิป CPU/GPU/RAM อัตโนมัติ\n• แก้จอดำ/ตัวละครโปร่งใสอัตโนมัติสำหรับ Mali / PowerVR / Xclipse / Adreno 5xx–739 (เปิด UseDepthCopy + FXAA + Bilinear ให้อัตโนมัติ)\n• หากพบเกมเด้ง (Crash Log) ระบบจะพักม็อดหนัก (fragments_android.rpf / mapres_android.rpf) เป็น .disabled ชั่วคราวโดยไม่ลบไฟล์ และปรับกราฟิกสู่โหมดปลอดภัยให้ทันที\n• เพิ่มปุ่มกดตรวจเช็ก Log & แก้จอดำ/เด้งด้วยตนเองได้ทุกเวลาในแท็บกราฟิกและแท็บแจ้งปัญหา",
   "versions": [
+    {
+      "versionCode": 48,
+      "versionName": "6.1",
+      "label": "v6.1 (ล่าสุด — Auto-Heal ตรวจ Crash Log + กันจอดำ Mali/Adreno/PowerVR อัตโนมัติ)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v6.1.apk",
+      "sizeBytes": 19449467
+    },
     {
       "versionCode": 47,
       "versionName": "6.0",
