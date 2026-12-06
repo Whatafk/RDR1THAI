@@ -1,39 +1,17 @@
 {
   "games": [
     {
-      "id": "thaiclean_v3",
-      "title": "RDR1 v1.58 ThaiClean v3.4 (60 FPS + เปลี่ยนภาษาในแอป + ลื่นขึ้น)",
-      "version": "v1.58 ThaiClean-v3.4",
-      "description": "แนะนำ! แปลไทยครบ + เปิดเกมเป็นภาษาไทยทันที (แก้ Android 13–16 บางรุ่นไม่ติดไทย + สลับไทย/Eng ในตัวจัดการ) + ปลดล็อก 60 FPS + Thermal Bypass + วัดอุณหภูมิแบบไม่หน่วงเฟรม (Direct Link โหลดในตัว + เช็ก SHA-256)",
+      "id": "rdr1_v40",
+      "title": "RDR1 v1.58 (อยากแปลเล่นเองK v4.0 — ตัวเกมฐานคลีน + 60 FPS + ม็อดแยก)",
+      "version": "v1.58 (v4.0)",
+      "description": "แนะนำ! ตัวเกมฐานคลีน 100% + ปลดล็อก 60 FPS + Thermal Bypass + แก้ต่อจอยแผนที่หาย + หน้าเข้าเกมโหลดม็อดไทย/Discord + เปิด-ปิดม็อดไทย/กราฟิก/ม็อดเสริมผ่าน Save Manager ได้ตลอดเวลา (Direct Link + เช็ก SHA-256)",
       "mode": "direct",
-      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1-v1.58-ThaiClean-v3.4-APKVision60FPS.apks",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1-v1.58-v4.0.apks",
       "webUrl": "https://gofile.io/d/daavrfOP",
-      "fileName": "RDR1-v1.58-ThaiClean-v3.4-APKVision60FPS.apks",
-      "sizeBytes": 7955523598,
-      "sha256": "8b37581b959bcd952bda8077587c7b2b501ebabba4f2629de0d32aa7b6c7363d",
+      "fileName": "RDR1-อยากแปลเล่นเองK-v4.0.apks",
+      "sizeBytes": 7951378446,
+      "sha256": "b6cb4d2088bc941d83b0556f63b2f53fc8b0d16d7546d122faf5d7bf47177bb8",
       "recommended": true
-    },
-    {
-      "id": "thaifull_v14",
-      "title": "RDR1 v1.58 ThaiFull v1.4",
-      "version": "v1.58 ThaiFull-v1.4",
-      "description": "เวอร์ชัน ThaiFull v1.4 (เปิดหน้า Gofile เพื่อโหลด แล้วกลับมาติดตั้งในแอปนี้ได้เลย)",
-      "mode": "web",
-      "webUrl": "https://gofile.io/d/daavrfOP",
-      "fileName": "RDR1-v1.58-ThaiFull-v1.4.apks",
-      "sizeBytes": 7958418780,
-      "recommended": false
-    },
-    {
-      "id": "thaiclean_v2",
-      "title": "RDR1 v1.58 ThaiClean v2 (APKVision 60 FPS)",
-      "version": "v1.58 ThaiClean-v2",
-      "description": "เวอร์ชัน ThaiClean v2 (เปิดหน้า Gofile เพื่อโหลด แล้วกลับมาติดตั้งในแอปนี้ได้เลย)",
-      "mode": "web",
-      "webUrl": "https://gofile.io/d/daavrfOP",
-      "fileName": "RDR1-v1.58-ThaiClean-v2-APKVision60FPS.apks",
-      "sizeBytes": 7955929030,
-      "recommended": false
     },
     {
       "id": "gofile_all",
