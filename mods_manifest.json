@@ -156,6 +156,21 @@
       ]
     },
     {
+      "id": "hd_world_mapres_pc_dxt",
+      "title": "🌿 ม็อดฉาก & หญ้าเขียว HD (PC DXT ต้นฉบับ)",
+      "source": "Modpack by Nothing (Nexus #721)",
+      "risk": "high",
+      "description": "ม็อดฉากและหญ้าเขียวความละเอียดสูงต้นฉบับ PC DXT (~304 MB) คมชัดเต็มรูปแบบ (ไม่ขัดกับแพตช์ไทย)",
+      "warning": "⚠️ ใช้เท็กซ์เจอร์ PC (DXT) ขนาด ~304 MB — แนะนำเครื่อง Snapdragon 8xx / RAM 8 GB+ (บน Mali หรือ RAM 4–6 GB อาจกระตุกหรือเด้งได้ แนะนำใช้รุ่น ASTC Lite แทน)",
+      "files": [
+        {
+          "name": "mapres_android.rpf",
+          "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/mods/mapres_android.rpf",
+          "sizeBytes": 318672896
+        }
+      ]
+    },
+    {
       "id": "rdr2_outfits_fragments",
       "title": "🤠 ม็อดชุดจอห์น RDR2 / Poncho / สูท & โมเดล",
       "source": "Modpack by Nothing (Nexus #721)",
