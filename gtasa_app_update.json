@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 11076721,
-  "changelog": "• แก้ภาษาไทยไม่ขึ้น 100%: แก้โครงสร้าง DirectoryIndex/PrunedDirectoryIndex ใน .pak และฝังแพตช์ไทย+ฟอนต์ Kanit ใน OBB\n• เพิ่มช่อง 'ภาษาไทย' และ 'English (อังกฤษ)' ให้สลับได้ในเมนู Language ของเกม\n• อัปเกรดตัวดาวน์โหลด 6 เธรด + retry 10 รอบ + User-Agent กันโหลดไม่ติด"
+  "sizeBytes": 10482719,
+  "changelog": "• รองรับตัวเกม Clean Base v2.0 (แยกม็อดไทย/ฟอนต์ออกจากตัวเกม 100% เปิด-ปิดได้อิสระ)\n• หน้าโหลดเข้าเกมสไตล์ RDR1 แสดงเครดิต 'อยากแปลเล่นเองK — แจกฟรี ห้ามขาย' + โหลดม็อดไทยได้ทันที\n• ตัดป๊อปอัป & เมนูลอย APKVision ออกทั้งหมดแล้ว"
 }
