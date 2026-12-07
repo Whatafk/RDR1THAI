@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 9352223,
-  "changelog": "• แก้บัคเข้าเกมแล้วเด้งครบ 4 จุด (แก้โครงสร้าง .pak relative blocks + PathHashIndex, จัดเรียง .so 16KB, คง libAPKVISION.so/AVConfig.json, ปรับลำดับ ModSyncProvider)\n• อัปเดตตัวเกม Clean Base v1.1 + รีเฟรชไฟล์ .pak ไทย & 3 ฟอนต์ให้อัตโนมัติ"
+  "sizeBytes": 11076721,
+  "changelog": "• แก้ภาษาไทยไม่ขึ้น 100%: แก้โครงสร้าง DirectoryIndex/PrunedDirectoryIndex ใน .pak และฝังแพตช์ไทย+ฟอนต์ Kanit ใน OBB\n• เพิ่มช่อง 'ภาษาไทย' และ 'English (อังกฤษ)' ให้สลับได้ในเมนู Language ของเกม\n• อัปเกรดตัวดาวน์โหลด 6 เธรด + retry 10 รอบ + User-Agent กันโหลดไม่ติด"
 }
