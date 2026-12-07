@@ -1,10 +1,17 @@
 {
-  "versionCode": 49,
-  "versionName": "6.2",
+  "versionCode": 50,
+  "versionName": "6.3",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19449467,
-  "changelog": "• 🛡️ แก้ปัญหาเกมเด้งบนชิป Adreno 650 / 6xx / 7xx: นำ UseDepthCopy ออกจากโปรไฟล์ Adreno 6xx/7xx (ใช้เฉพาะ Mali / PowerVR)\n• ปรับความแม่นยำของ Auto-Heal: ไม่บังคับสร้าง tune_android.rpf ทับโหมด Original บนชิป Adreno ที่เล่นได้ปกติ\n• คงระบบตรวจเช็ก last_crash.log และพักม็อดหนักเป็น .disabled อัตโนมัติ (ไม่ลบไฟล์) พร้อมปุ่มตรวจเช็กด้วยตนเอง",
+  "changelog": "• 🌐 อัปเกรดตัวดาวน์โหลดตัวเกม: ลดเหลือ 6 เธรดที่เสถียรกว่า + retry 10 รอบ + User-Agent ใหม่\n• 🛡️ แก้บั๊ก 'invalid entry CRC': ไม่ใช้ไฟล์ .part ค้างที่ไม่มีไฟล์ .state ต่อมั่ว (ลบเริ่มใหม่อัตโนมัติ)\n• 📦 อัปเดตแค็ตตาล็อกสำรองเป็น RDR1 v1.58 (อยากแปลเล่นเองK v4.0) Direct Link ล่าสุด",
   "versions": [
+    {
+      "versionCode": 50,
+      "versionName": "6.3",
+      "label": "v6.3 (ล่าสุด — แก้ตัวดาวน์โหลด 6 เธรด + รีเซ็ตไฟล์ค้างกัน CRC พัง + อัปเดต fallback v4.0)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v6.3.apk",
+      "sizeBytes": 19449467
+    },
     {
       "versionCode": 48,
       "versionName": "6.2",
@@ -74,125 +81,6 @@
       "label": "v4.7 (ตรวจจับบิลด์ตัวเกม v3.1/v4/v3/v2 + แนบใน Log)",
       "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.7.apk",
       "sizeBytes": 19412360
-    },
-    {
-      "versionCode": 36,
-      "versionName": "4.6",
-      "label": "v4.6 (แก้จอดำ/ค้าง Mali Android 16 + รองรับ v3.1 60 FPS ทุกรุ่น)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.6.apk",
-      "sizeBytes": 19412360
-    },
-    {
-      "versionCode": 35,
-      "versionName": "4.5",
-      "label": "v4.5 (ล่าสุด — แก้ล็อค 30 FPS บน MediaTek / ARM Mali)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.5.apk",
-      "sizeBytes": 19412360
-    },
-    {
-      "versionCode": 34,
-      "versionName": "4.4",
-      "label": "v4.4 (ล่าสุด — รองรับ 90/120/144 FPS + ตัวเกมปลดล็อกเฟรมเรต)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.4.apk",
-      "sizeBytes": 19412360
-    },
-    {
-      "versionCode": 33,
-      "versionName": "4.3",
-      "label": "v4.3 (ตัวตรวจหา & ล้างเซฟซ่อนแก้เซฟเด้งกลับมา)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.3.apk",
-      "sizeBytes": 19412360
-    },
-    {
-      "versionCode": 31,
-      "versionName": "4.2",
-      "label": "v4.2 (แก้บัคใบไม้ต้นไม้สีขาวบน Mali)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.2.apk",
-      "sizeBytes": 19404168
-    },
-    {
-      "versionCode": 30,
-      "versionName": "4.1",
-      "label": "v4.1 (แก้น้ำแตกเป็นพิกเซล + DiscardZPrepass Mali + ส่ง Log ละเอียด)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.1.apk",
-      "sizeBytes": 19404168
-    },
-    {
-      "versionCode": 29,
-      "versionName": "4.0",
-      "label": "v4.0 (ล่าสุด — รองรับย้อนเวอร์ชันแพตช์ไทย & ตัวจัดการทุกเวอร์ชัน)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v4.0.apk",
-      "sizeBytes": 19400072
-    },
-    {
-      "versionCode": 28,
-      "versionName": "3.9",
-      "label": "v3.9 (แก้เฟรมร่วงโหมดกราฟิก + รองรับป้ายเมือง Armadillo)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.9.apk",
-      "sizeBytes": 19395976
-    },
-    {
-      "versionCode": 27,
-      "versionName": "3.8",
-      "label": "v3.8 (ลบเซฟปัจจุบัน + Auto-Backup + 5 โปรไฟล์ชิป)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.8.apk",
-      "sizeBytes": 19395976
-    },
-    {
-      "versionCode": 26,
-      "versionName": "3.7",
-      "label": "v3.7 (แก้ 20 FPS โหมด Original)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.7.apk",
-      "sizeBytes": 19387784
-    },
-    {
-      "versionCode": 25,
-      "versionName": "3.6",
-      "label": "v3.6 (แก้เด้งสลับโหมดกราฟิกกลางเกม)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.6.apk",
-      "sizeBytes": 19387784
-    },
-    {
-      "versionCode": 24,
-      "versionName": "3.5",
-      "label": "v3.5 (ทดลองแยก PerfMode)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.5.apk",
-      "sizeBytes": 19383688
-    },
-    {
-      "versionCode": 23,
-      "versionName": "3.4",
-      "label": "v3.4 (ล็อกภาพ HD + ล้างแพตช์เก่า)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.4.apk",
-      "sizeBytes": 19383688
-    },
-    {
-      "versionCode": 22,
-      "versionName": "3.3",
-      "label": "v3.3 (หน้าต่างอัปเดต Log + จัดการดาวน์โหลด)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.3.apk",
-      "sizeBytes": 19383688
-    },
-    {
-      "versionCode": 21,
-      "versionName": "3.2",
-      "label": "v3.2 (ปรับปรุงตัวติดตั้งเกม)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.2.apk",
-      "sizeBytes": 19383688
-    },
-    {
-      "versionCode": 20,
-      "versionName": "3.1",
-      "label": "v3.1 (ปรับปรุงระบบกราฟิก Lite)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.1.apk",
-      "sizeBytes": 19383688
-    },
-    {
-      "versionCode": 19,
-      "versionName": "3.0",
-      "label": "v3.0 (หน้าปรับแต่งกราฟิก 2x2)",
-      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v3.0.apk",
-      "sizeBytes": 19375496
     }
   ]
 }
