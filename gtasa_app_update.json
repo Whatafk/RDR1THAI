@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "2.0",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 10482719,
-  "changelog": "• รองรับตัวเกม Clean Base v2.0 (แยกม็อดไทย/ฟอนต์ออกจากตัวเกม 100% เปิด-ปิดได้อิสระ)\n• หน้าโหลดเข้าเกมสไตล์ RDR1 แสดงเครดิต 'อยากแปลเล่นเองK — แจกฟรี ห้ามขาย' + โหลดม็อดไทยได้ทันที\n• ตัดป๊อปอัป & เมนูลอย APKVision ออกทั้งหมดแล้ว"
+  "sizeBytes": 10499103,
+  "changelog": "• อัปเดต GTA SA Manager v2.0 UI 5 แท็บสไตล์ RDR1 (เซฟเกม • กราฟิก • ไทย&ฟอนต์ • ม็อดเสริม • ตัวเกม)\n• รองรับจัดการเซฟ/นำเข้า/สำรอง/แชร์เซฟ .zip และเชื่อมต่อกับ Clean Base v2.2 อัตโนมัติ"
 }
