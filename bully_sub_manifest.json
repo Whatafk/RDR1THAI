@@ -1,29 +1,29 @@
 {
-  "version": "3.2.2",
+  "version": "3.2.3",
   "credit": "อยากแปลเล่นเองK",
   "packs": {
     "context": {
       "label": "โหมดผสมตามบริบท & อารมณ์ (แนะนำ)",
       "fileName": "sub_context.zip",
-      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.2/sub_context.zip",
-      "sizeBytes": 7722425,
-      "sha256": "3ff8b0877560eb91033d2ac890d8a7fa74acd5db6fdbad95189336e16d566de0"
+      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.3/sub_context.zip",
+      "sizeBytes": 8006175,
+      "sha256": "57462e861d26aac0a30ee4cd95bdca6c89398ed48aac9428a6e8ebc763f0308e"
     },
     "rough": {
       "label": "โหมดหยาบจัดเต็ม (ไม่มีเซ็นเซอร์)",
       "fileName": "sub_rough.zip",
-      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.2/sub_rough.zip",
-      "sizeBytes": 7716681,
-      "sha256": "6988ec3a91f4ddc939103447639076ee3d2df6ced2d1db56d0e90b92da5be9f2"
+      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.3/sub_rough.zip",
+      "sizeBytes": 8000431,
+      "sha256": "84fa012caa22b0ae1c6a5ede39d1597dec55328336a2fd620bd23b717ccc05bd"
     },
     "normal": {
       "label": "โหมดปกติ (สำนวนมาตรฐาน)",
       "fileName": "sub_normal.zip",
-      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.2/sub_normal.zip",
-      "sizeBytes": 7723622,
-      "sha256": "0b51ab7a0a686daee256b5b53b13244fb9711f1497127a21d1f2f7b0d58afb57"
+      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.3/sub_normal.zip",
+      "sizeBytes": 8007372,
+      "sha256": "dce156cef91a614f678bc0be8660ff06976b336f37b73f0b0dc37a403b382b4c"
     }
   },
-  "updatedAt": "2026-12-10T23:57:06+07:00",
-  "description": "ขัดเกลาภาษาไทย แก้คำผิด ปรับสำนวนครบทั้ง 3 โหมด + แปลป้ายโรงเรียนบูลเวิร์ธภาษาไทยชุดแรก 22 ป้าย"
+  "updatedAt": "2026-12-11T00:22:07+07:00",
+  "description": "ขัดเกลาภาษาไทย แก้คำผิด ครบทั้ง 3 โหมด + แก้ป้ายห้อง ผอ. + แปลป้ายและโปสเตอร์โรงเรียนบูลเวิร์ธรวม 40 ชิ้น"
 }
