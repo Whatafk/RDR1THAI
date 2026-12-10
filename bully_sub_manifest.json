@@ -1,29 +1,29 @@
 {
-  "version": "3.2.3",
+  "version": "3.2.4",
   "credit": "อยากแปลเล่นเองK",
   "packs": {
     "context": {
       "label": "โหมดผสมตามบริบท & อารมณ์ (แนะนำ)",
       "fileName": "sub_context.zip",
-      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.3/sub_context.zip",
-      "sizeBytes": 8006175,
-      "sha256": "57462e861d26aac0a30ee4cd95bdca6c89398ed48aac9428a6e8ebc763f0308e"
+      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.4/sub_context.zip",
+      "sizeBytes": 8471290,
+      "sha256": "0fb44a95e42e7c17988f7abc069a3a6acc006d0bc2ce10e1440d6c4c87a2b100"
     },
     "rough": {
       "label": "โหมดหยาบจัดเต็ม (ไม่มีเซ็นเซอร์)",
       "fileName": "sub_rough.zip",
-      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.3/sub_rough.zip",
-      "sizeBytes": 8000431,
-      "sha256": "84fa012caa22b0ae1c6a5ede39d1597dec55328336a2fd620bd23b717ccc05bd"
+      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.4/sub_rough.zip",
+      "sizeBytes": 8465546,
+      "sha256": "2f96f7940b892fad8fdd133a4c3e35cd8cf5e1a07bba86d0f44e165ab5434e24"
     },
     "normal": {
       "label": "โหมดปกติ (สำนวนมาตรฐาน)",
       "fileName": "sub_normal.zip",
-      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.3/sub_normal.zip",
-      "sizeBytes": 8007372,
-      "sha256": "dce156cef91a614f678bc0be8660ff06976b336f37b73f0b0dc37a403b382b4c"
+      "url": "https://github.com/Whatafk/RDR1THAI/releases/download/bully-subs-v3.2.4/sub_normal.zip",
+      "sizeBytes": 8472487,
+      "sha256": "b614c6d4ba1a9efa52fd92f2c2fb9d59936d2d91fc79cd5bf59fe4efda5a122c"
     }
   },
-  "updatedAt": "2026-12-11T00:22:07+07:00",
-  "description": "ขัดเกลาภาษาไทย แก้คำผิด ครบทั้ง 3 โหมด + แก้ป้ายห้อง ผอ. + แปลป้ายและโปสเตอร์โรงเรียนบูลเวิร์ธรวม 40 ชิ้น"
+  "updatedAt": "2026-12-11T00:54:25+07:00",
+  "description": "ขัดเกลาภาษาไทย ครบ 3 โหมด + แปลป้ายโรงเรียน โรงยิม สระว่ายน้ำ ชมรมมวย ร้านค้า เมืองบูลเวิร์ธ สวนสนุก และโรงพยาบาลบ้ารวม 72 ชิ้น"
 }
