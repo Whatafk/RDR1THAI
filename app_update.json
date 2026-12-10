@@ -1,10 +1,17 @@
 {
-  "versionCode": 50,
-  "versionName": "6.3",
+  "versionCode": 51,
+  "versionName": "6.4",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
-  "sizeBytes": 19449467,
-  "changelog": "• 🌐 อัปเกรดตัวดาวน์โหลดตัวเกม: ลดเหลือ 6 เธรดที่เสถียรกว่า + retry 10 รอบ + User-Agent ใหม่\n• 🛡️ แก้บั๊ก 'invalid entry CRC': ไม่ใช้ไฟล์ .part ค้างที่ไม่มีไฟล์ .state ต่อมั่ว (ลบเริ่มใหม่อัตโนมัติ)\n• 📦 อัปเดตแค็ตตาล็อกสำรองเป็น RDR1 v1.58 (อยากแปลเล่นเองK v4.0) Direct Link ล่าสุด",
+  "sizeBytes": 19453563,
+  "changelog": "• 🎭 เพิ่มการ์ดเลือกโหมดคำแปลภาษาไทย 3 สไตล์ในแท็บแพตช์ไทย:\n  1) 🎬 โหมดภาพยนตร์ / ตามบริบทคาวบอย (แนะนำ)\n  2) 🔥 โหมดเถื่อนจัดเต็ม (คำหยาบเต็มรูปแบบ ไม่เซ็นเซอร์)\n  3) 🌿 โหมดทั่วไป / สายสตรีม (สะอาด ไม่ติดเหลือง)\n• เกลาคำแปลไทยใหม่ทั้งเกม แก้คำตัดบรรทัดกลางคำและคำผิดให้ลื่นไหลขึ้น",
   "versions": [
+    {
+      "versionCode": 51,
+      "versionName": "6.4",
+      "label": "v6.4 (ล่าสุด — เพิ่มเลือกโหมดคำแปลไทย 3 สไตล์ + เกลาคำแปลใหม่)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v6.4.apk",
+      "sizeBytes": 19453563
+    },
     {
       "versionCode": 50,
       "versionName": "6.3",
