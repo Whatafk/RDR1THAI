@@ -1,0 +1,38 @@
+{
+  "version": "2.7.0",
+  "credit": "อยากแปลเล่นเองK",
+  "packs": {
+    "cinematic": {
+      "label": "โหมดภาพยนตร์ / ตามบริบทคาวบอย (แนะนำ)",
+      "fileName": "sub_cinematic.zip",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/sub_cinematic.zip",
+      "rpfUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/cinematic/strings_android.rpf",
+      "sizeBytes": 41481663,
+      "sha256": "c3d0587cda0fdb7e0a756350e888ffc87f2b6119c5a809dccd8c275fdb57dc30",
+      "rpfSizeBytes": 104705968,
+      "rpfSha256": "0a8efc7770e503ffc844953da0b58f5989529f42c20c5ba1ac717ab9d6726162"
+    },
+    "rough": {
+      "label": "โหมดเถื่อนจัดเต็ม (คำหยาบเต็มรูปแบบ ไม่เซ็นเซอร์)",
+      "fileName": "sub_rough.zip",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/sub_rough.zip",
+      "rpfUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/rough/strings_android.rpf",
+      "sizeBytes": 41486366,
+      "sha256": "a7a8f2c7e855b1bf92d2eec024054cf8ddfa785ff33e609ecda3a48d971f6cfd",
+      "rpfSizeBytes": 104698048,
+      "rpfSha256": "dc0e22911e8b9fc6d366bcd42d03fdaa3b70fff8d836ebff7b82a31c2fca1e4b"
+    },
+    "normal": {
+      "label": "โหมดทั่วไป / สายสตรีม (สะอาด ไม่ติดเหลือง)",
+      "fileName": "sub_normal.zip",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/sub_normal.zip",
+      "rpfUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/normal/strings_android.rpf",
+      "sizeBytes": 41482963,
+      "sha256": "9a540d3b66148bd88af9c122fe8f8309ce234f172f5fd831a6b2cc53aa2e23e8",
+      "rpfSizeBytes": 104714112,
+      "rpfSha256": "a27cbec12fd1ff01e85cb3a083690145697c67453a974d6c8be90029399c2791"
+    }
+  },
+  "updatedAt": "2026-12-11T00:10:13+07:00",
+  "description": "เกลาคำแปลภาษาไทย RDR1 แก้คำผิด/ตัดบรรทัดกลางคำ พร้อมโหมดภาษาไทย 3 สไตล์: ภาพยนตร์ (แนะนำ), เถื่อนจัดเต็ม, และทั่วไป (สายสตรีม)"
+}
