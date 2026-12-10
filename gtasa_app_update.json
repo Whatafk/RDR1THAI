@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.0",
+  "versionCode": 6,
+  "versionName": "2.3",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 10499103,
-  "changelog": "• อัปเดต GTA SA Manager v2.0 UI 5 แท็บสไตล์ RDR1 (เซฟเกม • กราฟิก • ไทย&ฟอนต์ • ม็อดเสริม • ตัวเกม)\n• รองรับจัดการเซฟ/นำเข้า/สำรอง/แชร์เซฟ .zip และเชื่อมต่อกับ Clean Base v2.2 อัตโนมัติ"
+  "sizeBytes": 17114304,
+  "changelog": "• อัปเดต GTA SA Manager v2.3 รองรับปลดล็อก Native FPS 30/45/60/90/120/Max (ตาม Refresh Rate จริงของจอ)\n• แก้ระบบสลับ 3 ฟอนต์ (Kanit / Leelawadee / Tahoma) และปุ่มสลับไทย/อังกฤษให้ทำงานได้จริง 100% ด้วย Pak ลำดับสูงสุด (Gameface-*_1_P.pak)\n• ลบ CVar ที่ไม่มีจริงออก ใช้เฉพาะค่ากราฟิก UE4 ที่มีจริง + เพิ่มปรับ AA / Detail / Sharpen\n• อัปเกรดปุ่ม SAF จัดการเซฟ (ดึง/ส่งเซฟตรงเข้า SaveGames) และนำเข้าม็อด .zip/.pak อัตโนมัติ"
 }
