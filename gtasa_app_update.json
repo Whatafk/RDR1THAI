@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.9",
+  "versionCode": 13,
+  "versionName": "3.0",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 17172240,
-  "changelog": "• แก้ปัญหาปุ่มในเกมกดไม่ตรงตำแหน่ง (ถอด r.MobileContentScaleFactor ที่ทำให้จุดสัมผัสเพี้ยนออกทั้งหมด)\n• เพิ่มตัวแปลงเซฟ Classic (.b) → Definitive Edition (.sav) อัตโนมัติตอนนำเข้า (รองรับทั้ง .sav ทุกแพลตฟอร์ม, .b เซฟคลีน และ .zip)\n• เพิ่มตัวปรับจำนวนคนเดินถนน (NPC) และรถบนถนน (Traffic) 0%–150% + ระยะมองเห็น ช่วยให้ FPS นิ่งขึ้นมาก"
+  "sizeBytes": 17168144,
+  "changelog": "• ล้างระบบจัดการเซฟใหม่แบบคลีนเหมือน RDR1 Manager: สร้างและเชื่อมโฟลเดอร์เซฟอัตโนมัติ ไม่ต้องกดเลือกโฟลเดอร์ SAF เองอีกต่อไป\n• แก้บั๊กตรวจไฟล์ .sav ขึ้นไม่รองรับ: รองรับไฟล์เซฟจริงของ GTA SA DE (หัวไฟล์ 00 FF 00 FF เช่น GTASAsf3.sav) พร้อมอ่านชื่อภารกิจแสดงในรายการ (เช่น [SWEET_3]) และรองรับทั้ง .sav / .zip"
 }
