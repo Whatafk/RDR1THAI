@@ -31,6 +31,16 @@
       "sha256": "59796ee901e6388ddaeb835e5d915d82c784f60b2bad383218f8b35e306071a6",
       "rpfSizeBytes": 103699232,
       "rpfSha256": "57609af130ebfb3acd1c660d1bd008dce2d4c3d1b5846e06610901924a893179"
+    },
+    "original": {
+      "label": "โหมดภาษาไทยแบบเดิม (ต้นฉบับ)",
+      "fileName": "strings_android.rpf",
+      "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/original/strings_android.rpf",
+      "rpfUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/rdr1/original/strings_android.rpf",
+      "sizeBytes": 103154464,
+      "sha256": "6876290f921a9e5bbb59a29b67a23dba9293e4ef4f8bd1ce4b08f288837b0bef",
+      "rpfSizeBytes": 103154464,
+      "rpfSha256": "6876290f921a9e5bbb59a29b67a23dba9293e4ef4f8bd1ce4b08f288837b0bef"
     }
   },
   "updatedAt": "2026-12-11T00:59:46+07:00",
