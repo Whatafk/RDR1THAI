@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.5",
+  "versionCode": 9,
+  "versionName": "2.6",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 17155703,
-  "changelog": "• อัปเดต GTA SA Manager v2.5 ปรับกราฟิกละเอียดระดับ RDR Manager เพื่อคุม FPS ให้นิ่งไม่แกว่ง (22 ตัวปรับ UE4)\n• เพิ่ม Dynamic Resolution Scaling (DRS เปิด/ปิด + Min/Max % + FrameTimeBudget) และ MobileContentScaleFactor\n• เพิ่มตัวคุมเงา/แสงตัวกินสเปก: Shadow Cascades, Shadow Distance, SSR เงาสะท้อน, Ambient Occlusion, Depth of Field, Refraction, VolumetricFog, ระยะแสงไฟในเมือง, URO ลดภาระ CPU, Streaming Pool และ MipMap LOD Bias"
+  "sizeBytes": 17159799,
+  "changelog": "• อัปเดต GTA SA Manager v2.6 แก้บั๊กกดปรับค่าแล้วหน้าจอเด้งขึ้นบนสุดครบทุกแท็บ (อัปเดตปุ่ม/สไลเดอร์/สวิตช์ทันทีในหน้าเดิม + จำตำแหน่งเลื่อน)\n• ดีไซน์หน้าปรับกราฟิกใหม่สวยงามขึ้น พร้อมแถบ Live Performance Meter ประเมินความลื่นแบบเรียลไทม์\n• เพิ่มคู่มือแนะนำในหน้ากราฟิก (ลดอะไรลื่น / เพิ่มอะไรชัด) บนทุกตัวปรับ"
 }
