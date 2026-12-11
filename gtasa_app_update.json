@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.6",
+  "versionCode": 10,
+  "versionName": "2.7",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 17159799,
-  "changelog": "• อัปเดต GTA SA Manager v2.6 แก้บั๊กกดปรับค่าแล้วหน้าจอเด้งขึ้นบนสุดครบทุกแท็บ (อัปเดตปุ่ม/สไลเดอร์/สวิตช์ทันทีในหน้าเดิม + จำตำแหน่งเลื่อน)\n• ดีไซน์หน้าปรับกราฟิกใหม่สวยงามขึ้น พร้อมแถบ Live Performance Meter ประเมินความลื่นแบบเรียลไทม์\n• เพิ่มคู่มือแนะนำในหน้ากราฟิก (ลดอะไรลื่น / เพิ่มอะไรชัด) บนทุกตัวปรับ"
+  "sizeBytes": 17168144,
+  "changelog": "• แก้ปัญหาค่ากราฟิกไม่เข้าเกมจริงใน UE4 Shipping! Manager v2.7 จะสร้างไฟล์ Gameface-GfxConfig_1_P.pak (AndroidEngine.ini + AndroidScalability.ini) แพ็กค่ากราฟิกและ DRS/Shadow/SSR/AO/URO ทุกตัวเข้าเอนจินเกมโดยตรง\n• แค่กดอัปเดตใน Manager แล้วเลือกพรีเซ็ต ⚡ 60 FPS นิ่ง (หรือปรับค่าใหม่ 1 ครั้ง) แล้วกด ▶ เล่น ได้เลย ไม่ต้องลงตัวเกม 8 GB ใหม่"
 }
