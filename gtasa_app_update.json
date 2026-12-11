@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "2.4",
+  "versionCode": 8,
+  "versionName": "2.5",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/gtasa/GTASA_Manager.apk",
-  "sizeBytes": 17151607,
-  "changelog": "• อัปเดต GTA SA Manager v2.4 รองรับเปิด/ปิดเมนูม็อดในเกม (In-Game Mod Menu ภาษาไทย — ต้องใช้คู่ตัวเกม v2.4-modmenu)\n• เพิ่มคลังม็อดสำเร็จรูปในตัว (.pak กดเปิด/ปิดได้เลย): รถแรง (handling.cfg), ปืนแรง/แม็กใหญ่ x3 (weapon.dat), ท้องฟ้าสดใส (timecyc.dat), และปรับความหนาแน่นรถ/คน (popcycle.dat)\n• เพิ่มตัวล็อค FPS 30/40/45/60/90/120/144/ปลดสุด + โหมดคุมเฟรมนิ่ง (VSync / Swappy Frame Pacing) ซิงค์ค่ากับเมนูปรับ FPS สดในเกม"
+  "sizeBytes": 17155703,
+  "changelog": "• อัปเดต GTA SA Manager v2.5 ปรับกราฟิกละเอียดระดับ RDR Manager เพื่อคุม FPS ให้นิ่งไม่แกว่ง (22 ตัวปรับ UE4)\n• เพิ่ม Dynamic Resolution Scaling (DRS เปิด/ปิด + Min/Max % + FrameTimeBudget) และ MobileContentScaleFactor\n• เพิ่มตัวคุมเงา/แสงตัวกินสเปก: Shadow Cascades, Shadow Distance, SSR เงาสะท้อน, Ambient Occlusion, Depth of Field, Refraction, VolumetricFog, ระยะแสงไฟในเมือง, URO ลดภาระ CPU, Streaming Pool และ MipMap LOD Bias"
 }
