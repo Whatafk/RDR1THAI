@@ -41,12 +41,12 @@
         {
           "name": "armadillo_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/armadillo_android.rpf",
-          "sizeBytes": 21164256
+          "sizeBytes": 21166304
         },
         {
           "name": "blackwater_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/blackwater_android.rpf",
-          "sizeBytes": 46098352
+          "sizeBytes": 45615024
         },
         {
           "name": "butterbridgea_android.rpf",
@@ -71,12 +71,12 @@
         {
           "name": "chuparosa_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/chuparosa_android.rpf",
-          "sizeBytes": 23583824
+          "sizeBytes": 23499856
         },
         {
           "name": "escalara_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/escalara_android.rpf",
-          "sizeBytes": 27661088
+          "sizeBytes": 27650848
         },
         {
           "name": "fronterabridgeafter_android.rpf",
@@ -91,7 +91,7 @@
         {
           "name": "hennigansranch_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/hennigansranch_android.rpf",
-          "sizeBytes": 20445024
+          "sizeBytes": 20420448
         },
         {
           "name": "manzanita_android.rpf",
@@ -121,22 +121,22 @@
         {
           "name": "thieveslanding_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/thieveslanding_android.rpf",
-          "sizeBytes": 30400880
+          "sizeBytes": 30056816
         },
         {
           "name": "tumbleweed_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/tumbleweed_android.rpf",
-          "sizeBytes": 23989840
+          "sizeBytes": 23909968
         },
         {
           "name": "unionpacific_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/unionpacific_android.rpf",
-          "sizeBytes": 15874272
+          "sizeBytes": 15853792
         },
         {
           "name": "wreckserendipity_android.rpf",
           "url": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/wreckserendipity_android.rpf",
-          "sizeBytes": 7453472
+          "sizeBytes": 7455520
         }
       ]
     },
