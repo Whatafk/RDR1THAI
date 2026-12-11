@@ -1,10 +1,17 @@
 {
-  "versionCode": 52,
-  "versionName": "6.5",
+  "versionCode": 53,
+  "versionName": "6.6",
   "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/RDR1_SaveManager.apk",
   "sizeBytes": 19453563,
-  "changelog": "• 📜 เพิ่มโหมดที่ 4: 'โหมดภาษาไทยแบบเดิม (ต้นฉบับ)' สำหรับผู้ที่คุ้นเคยสำนวนเดิม\n• 🎭 เลือกสลับคำแปลไทยได้ครบ 4 สไตล์ (ภาพยนตร์ / เถื่อนจัดเต็ม / ทั่วไป / แบบเดิม) ในแท็บแพตช์ไทย",
+  "changelog": "• 🧹 เพิ่มระบบตรวจสอบและล้างไฟล์ strings_android.rpf ที่เสียหาย/ค้างหน้าโหลดให้อัตโนมัติ\n• 📜 รองรับโหมดภาษาไทย 4 สไตล์ (ภาพยนตร์ / เถื่อนจัดเต็ม / ทั่วไป / แบบเดิม)",
   "versions": [
+    {
+      "versionCode": 53,
+      "versionName": "6.6",
+      "label": "v6.6 (ล่าสุด — ล้างม็อดไทยเก่าที่เสียหายอัตโนมัติ แก้ค้างหน้ากำลังโหลด)",
+      "apkUrl": "https://pub-4d0abcf2d7a44d329d1e9521b4876ef0.r2.dev/archive/apk/RDR1_SaveManager_v6.6.apk",
+      "sizeBytes": 19453563
+    },
     {
       "versionCode": 52,
       "versionName": "6.5",
